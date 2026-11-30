@@ -1,0 +1,5 @@
+
+profile {
+    output DP-2 position 0,0 mode 1920x1080@143.8550 scale 1.00 transform normal
+    output DP-1 position 1920,0 mode 1920x1080@143.8550 scale 1.00 transform normal
+}

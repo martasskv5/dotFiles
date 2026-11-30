@@ -1,0 +1,80 @@
+# ==============================================================================
+# 1. GLOBAL DEFAULTS & CACHE BLOCKS
+# ==============================================================================
+*
+
+# Allow traversing into .config
+!/.config/
+/.config/*
+
+# Universal blocks for noise, caches, and backups
+**/Cache/
+**/CachedData/
+**/*.log
+**/*.bak
+
+# ==============================================================================
+# 2. ROOT DOTFILES WHITELIST
+# ==============================================================================
+!/.gitignore
+!/.zshrc
+
+# ==============================================================================
+# 3. CONFIG WHITELISTS
+# ==============================================================================
+!/.config/starship.toml
+
+# Core WM & Bar
+!/.config/niri/
+!/.config/niri/**
+/.config/niri/backup/
+/.config/niri/hypr_import/
+/.config/niri/UserConfigs/
+/.config/niri/Monitor_Profiles/
+
+!/.config/kanshi/
+!/.config/kanshi/**
+!/.config/waybar/
+!/.config/waybar/**
+!/.config/swaync/
+!/.config/swaync/**
+!/.config/rofi/
+!/.config/rofi/**
+!/.config/noctalia/
+!/.config/noctalia/**
+!/.config/wallust/
+!/.config/wallust/**
+!/.config/hyprlock/
+!/.config/hyprlock/**
+!/.config/swappy/
+!/.config/swappy/**
+
+# Terminals, Shell & Editors
+!/.config/fish/
+!/.config/fish/**
+!/.config/kitty/
+!/.config/kitty/**
+!/.config/alacritty/
+!/.config/alacritty/**
+!/.config/nvim/
+!/.config/nvim/**
+!/.config/zed/
+!/.config/zed/**
+
+# System & Utilities
+!/.config/btop/
+!/.config/btop/**
+!/.config/cava/
+!/.config/cava/**
+!/.config/fastfetch/
+!/.config/fastfetch/**
+!/.config/yazi/
+!/.config/yazi/**
+!/.config/mpv/
+!/.config/mpv/**
+!/.config/gtk-3.0/
+!/.config/gtk-3.0/**
+!/.config/gtk-4.0/
+!/.config/gtk-4.0/**
+!/.config/yadm/
+!/.config/yadm/**
