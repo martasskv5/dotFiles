@@ -34,7 +34,8 @@ binds {
     Mod+Alt+C hotkey-overlay-title="Calculator" { spawn-sh "$HOME/.config/niri/UserScripts/RofiCalc.sh"; }
     Mod+Ctrl+R hotkey-overlay-title="Theme selector" { spawn-sh "$HOME/.config/niri/scripts/RofiThemeSelector.sh"; }
     Mod+Ctrl+Shift+R hotkey-overlay-title="Theme selector+" { spawn-sh "pkill rofi || true && $HOME/.config/niri/scripts/RofiThemeSelector-modified.sh"; }
-    Mod+W hotkey-overlay-title="Select wallpaper" { spawn-sh "$HOME/.config/niri/UserScripts/WallpaperSelect.sh"; }
+    //Mod+W hotkey-overlay-title="Select wallpaper" { spawn-sh "$HOME/.config/niri/UserScripts/WallpaperSelect.sh"; }
+    Mod+W hotkey-overlay-title="Select wallpaper" { spawn-sh "noctalia msg panel-toggle martasskv5/wallpaper-select:picker"; }
     Mod+Shift+W hotkey-overlay-title="Wallpaper effects" { spawn-sh "$HOME/.config/niri/UserScripts/WallpaperEffects.sh"; }
     Ctrl+Alt+W hotkey-overlay-title="Random wallpaper" { spawn-sh "$HOME/.config/niri/UserScripts/WallpaperRandom.sh"; }
 

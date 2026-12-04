@@ -497,3 +497,4 @@ if [ -x '/home/martinko/.dotnetup/dotnetup' ]; then
     eval "$('/home/martinko/.dotnetup/dotnetup' env script --shell zsh --dotnet --dotnetup)"
 fi
 # dotnetup: end
+export PATH="/home/martinko/.local/share/dotnetup/dotnet:$PATH"
