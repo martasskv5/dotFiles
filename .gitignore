@@ -78,3 +78,4 @@
 !/.config/gtk-4.0/**
 !/.config/yadm/
 !/.config/yadm/**
+/.config/kanshi/config
