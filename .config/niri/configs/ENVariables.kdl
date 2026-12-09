@@ -29,7 +29,7 @@ environment {
 
     SSH_ASKPASS "/usr/bin/ksshaskpass"
     SSH_ASKPASS_REQUIRE "prefer"
-    SSH_AUTH_SOCK "/tmp/ssh-agent-martinko.sock"
+    SSH_AUTH_SOCK "/run/user/1000/noctalia-ssh-agent.sock: socket"
 
     __GLX_VENDOR_LIBRARY_NAME "nvidia"
     LIBVA_DRIVER_NAME "nvidia"

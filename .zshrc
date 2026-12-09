@@ -255,7 +255,7 @@ r() {
 # Set ssh agent
 #eval $(keychain --eval --agents ssh id_rsa)
 #eval "$(ssh-agent -s)"
-export SSH_AUTH_SOCK="/tmp/ssh-agent-$USER.sock"
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/noctalia-ssh-agent.sock"
 
 # pnpm
 export PNPM_HOME="/home/martinko/.local/share/pnpm"
