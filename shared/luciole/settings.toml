@@ -2,6 +2,7 @@ schema_version = 1
 
 [browser]
 accessed_column_width = 156
+background_opacity = 0.75
 chooser_directories_first = true
 chooser_hidden_last = false
 chooser_list_icon_size = 32

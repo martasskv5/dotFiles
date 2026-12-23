@@ -71,3 +71,13 @@ window-rule {
 }
 
 
+window-rule {
+    match app-id="^dev\\.noctalia\\.luciole(-chooser)?$"
+    draw-border-with-background false
+    background-effect {
+        blur true
+        noise 0.01
+        saturation 0.8
+    }
+}
+

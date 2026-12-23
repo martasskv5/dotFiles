@@ -55,3 +55,11 @@ layer-rule {
 
     block-out-from "screencast"
 }
+
+
+blur {
+    passes 2
+    offset 1.5
+    noise 0.01
+    saturation 1.1
+}
