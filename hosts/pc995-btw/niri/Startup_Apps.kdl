@@ -1,0 +1,1 @@
+spawn-sh-at-startup "qpwgraph -x -m ~/.config/host/audio-config.qpwgraph"

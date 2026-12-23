@@ -1,0 +1,62 @@
+<!DOCTYPE patchbay>
+<patchbay name="audio-config" version="1.1.0">
+ <items>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="loopback-1600-30" port="loopback-1600-30:output_FR"/>
+   <input node="GA104 High Definition Audio Controller Digital Stereo (HDMI) [MSI G242]" port="MSI G242:playback_FR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Virtual Input 1 (Green Port)" port="Virtual Input 1 (Green Port):monitor_FL"/>
+   <input node="Built-in Audio Analog Surround 4.0" port="ALCS1200A Analog:playback_FL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Virtual Input 2 (Black Port)" port="Virtual Input 2 (Black Port):monitor_RR"/>
+   <input node="Starship/Matisse HD Audio Controller Analog Surround 4.0" port="ALCS1200A Analog:playback_RR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Virtual Input 1 (Green Port)" port="Virtual Input 1 (Green Port):monitor_FL"/>
+   <input node="Starship/Matisse HD Audio Controller Analog Surround 4.0" port="ALCS1200A Analog:playback_FL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Virtual Input 1 (Green Port)" port="Virtual Input 1 (Green Port):monitor_FR"/>
+   <input node="Starship/Matisse HD Audio Controller Analog Surround 4.0" port="ALCS1200A Analog:playback_FR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Spotify/spotify" port="spotify:output_RL"/>
+   <input node="cava" port="cava:input_FL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="loopback-1600-30" port="loopback-1600-30:output_FL"/>
+   <input node="GA104 High Definition Audio Controller Digital Stereo (HDMI) [MSI G242]" port="MSI G242:playback_FL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Virtual Input 2 (Black Port)" port="Virtual Input 2 (Black Port):monitor_RL"/>
+   <input node="Built-in Audio Analog Surround 4.0" port="ALCS1200A Analog:playback_RL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="cava" port="cava:monitor_FR"/>
+   <input node="Virtual Input 2 (Black Port)" port="Virtual Input 2 (Black Port):playback_RR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Virtual Input 2 (Black Port)" port="Virtual Input 2 (Black Port):monitor_RL"/>
+   <input node="Starship/Matisse HD Audio Controller Analog Surround 4.0" port="ALCS1200A Analog:playback_RL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="cava" port="cava:monitor_FL"/>
+   <input node="Virtual Input 2 (Black Port)" port="Virtual Input 2 (Black Port):playback_RL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Spotify/spotify" port="spotify:output_RR"/>
+   <input node="cava" port="cava:input_FR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Virtual Input 1 (Green Port)" port="Virtual Input 1 (Green Port):monitor_FR"/>
+   <input node="Built-in Audio Analog Surround 4.0" port="ALCS1200A Analog:playback_FR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Virtual Input 2 (Black Port)" port="Virtual Input 2 (Black Port):monitor_RR"/>
+   <input node="Built-in Audio Analog Surround 4.0" port="ALCS1200A Analog:playback_RR"/>
+  </item>
+ </items>
+</patchbay>
+

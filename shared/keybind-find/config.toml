@@ -1,0 +1,8 @@
+[picker]
+kind = "dmenu"
+command = ["vicinae", "dmenu", "--placeholder", "Keybinds"]
+
+[providers]
+niri = false
+espanso = false
+

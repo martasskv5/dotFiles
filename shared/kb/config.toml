@@ -1,0 +1,11 @@
+# kb configuration
+vault = "/home/martinko/Documents/kb"
+kb_dir = "kb"          # notes go to <vault>/<kb_dir>/notes
+raw_dir = ""  # empty = <vault>/<kb_dir>/raw
+host = "127.0.0.1"
+port = 8766
+token = "9SVecZxp5w82Ep-XNwHUsB29QDIdxt6F"  # paste into the userscript (menu: KB: settings)
+redact = true
+allow_commands = true
+command_timeout = 30
+tool_roots = ["/home/martinko/Projects", "/home/martinko/Documents/kb", "/home/martinko/Downloads"]

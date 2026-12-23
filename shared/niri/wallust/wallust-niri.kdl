@@ -1,0 +1,29 @@
+// /* ---- 💫 Dynamic Colors for Niri 💫 ---- */
+// /* wallust template - colors-niri.kdl */
+
+layout {
+	background-color "#010001"
+
+	focus-ring {
+		active-color "#858588"
+		inactive-color "#929193"
+	}
+
+	border {
+		active-color "#858588"
+		inactive-color "#929193"
+	}
+
+	insert-hint {
+		color "#ACABB1"
+	}
+
+	shadow {
+		color "#010001aa"
+	}
+
+}
+
+overview {
+    backdrop-color "#73747B"
+}

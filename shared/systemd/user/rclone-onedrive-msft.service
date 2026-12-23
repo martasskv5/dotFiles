@@ -1,0 +1,12 @@
+[Unit]
+Description=Rclone OneDrive VFS Mount
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/rclone mount "OneDrive MSFT": "/home/martinko/OneDrive - MSFT" --vfs-cache-mode full --vfs-cache-max-age 24h --vfs-cache-max-size 10G
+ExecStop=/usr/bin/guestunmount "/home/martinko/OneDrive - MSFT"
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

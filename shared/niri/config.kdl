@@ -1,0 +1,26 @@
+
+screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+
+
+include "basicsettings.kdl" // Added by niri-settings
+include "configs/SystemSettings.kdl"
+include "configs/ENVariables.kdl"
+include "configs/Keybinds.kdl"
+include "configs/Laptops.kdl"
+include "configs/Startup_Apps.kdl"
+// include "configs/Tablet.kdl"
+include "configs/Animations.kdl"
+include "configs/WindowRules.kdl"
+include "configs/Monitors.kdl"
+include "configs/Workspaces.kdl"
+include "configs/user/Defaults.kdl"
+include "configs/user/Settings.kdl"
+include "configs/user/Decorations.kdl"
+include "configs/user/Animations.kdl"
+include "configs/user/WindowRules.kdl"
+include "configs/user/Startup_Apps.kdl"
+include "configs/user/Keybinds.kdl"
+// include "wallust/wallust-niri.kdl"
+include "~/.config/host/niri/overrides.kdl"
+
+include "configs/user/WindowAnimations.kdl"

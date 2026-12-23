@@ -1,0 +1,24 @@
+schema_version = 1
+
+[browser]
+accessed_column_width = 156
+chooser_directories_first = true
+chooser_hidden_last = false
+chooser_list_icon_size = 32
+chooser_show_hidden = true
+chooser_sort_by = "name"
+chooser_sort_descending = false
+created_column_width = 156
+group_column_width = 128
+location_column_width = 260
+modified_column_width = 156
+name_column_width = 508
+owner_column_width = 128
+permissions_column_width = 112
+preview_width = 302
+remember_folder_views = true
+show_hidden = true
+show_preview = false
+single_click_location_edit = true
+size_column_width = 118
+type_column_width = 110
