@@ -12,6 +12,7 @@ shared/filezilla/lockfile
 shared/filezilla/queue.sqlite3
 shared/filezilla/recentservers.xml
 shared/filezilla/sitemanager.xml
+shared/go/telemetry/*
 shared/luciole/.settings.toml.lock
 shared/nvim/local-plugins/*
 shared/OpenTabletDriver/Logs/*
