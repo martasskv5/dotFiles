@@ -8,6 +8,8 @@ shared/micro/syntax/*
 shared/rofi/wallust/*
 shared/Equicord/ExtensionCache/*
 shared/Equicord/MessageLoggerData/*
+shared/filezilla/filezilla.xml
+shared/filezilla/hostkeys.xml
 shared/filezilla/lockfile
 shared/filezilla/queue.sqlite3
 shared/filezilla/recentservers.xml
