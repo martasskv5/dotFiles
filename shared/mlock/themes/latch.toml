@@ -1,0 +1,62 @@
+# A clock of big block letters on a light plate, after a hyprlock theme.
+#
+# It needs the figlet font "Delta Corps Priest 1 w numbers" in ~/.local/share/figlet or
+# /usr/share/figlet/fonts. `mlock` reads the font itself, without the program figlet. Without the font
+# the clock is plain and small. The wallpaper is up to you; a dark one without colours fits best.
+
+[background]
+image = "~/Pictures/wallpapers/BW-Doors.jpg"
+dim = 0.3
+
+[colors]
+background = "#000000"
+text = "#e7e1c2"
+muted = "#e7e1c2b3"
+field = "#f5f2e6"
+error = "#ff0000"
+
+[animation]
+leave = 300
+
+# Behind the clock
+[widgets.shapes.plate]
+width = 700
+height = 220
+radius = 20
+fill = "#dededec4"
+border_width = 2
+border_color = "#000000"
+enter = { effect = "zoom", scale = 0.9, duration = 600 }
+
+[widgets.clock]
+anchor = "center"
+offset = [0, 0]
+format = "%H : %M"
+figlet = "Delta Corps Priest 1 w numbers"
+# Of the small characters that the big ones are made of
+size = 18
+color = "#000000"
+enter = { effect = "zoom", scale = 0.9, duration = 600 }
+
+[widgets.date]
+visible = false
+
+[widgets.username]
+visible = false
+
+[widgets.input]
+offset = [0, 300]
+hide_when_empty = true
+width = 280
+height = 60
+radius = 30
+border_width = 0
+error_fill = "#ff0000a6"
+dot_color = "#2f2f2ea6"
+text_color = "#2f2f2e"
+placeholder_color = "#2f2f2ea6"
+dot_size = 15
+dot_spacing = 20
+
+[widgets.settings]
+visible = false
