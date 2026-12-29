@@ -54,7 +54,7 @@ GDK_BACKEND=$BACKEND yad \
 " CTRL SHIFT Print" "screenshot timer 10 secs " "(grim)" \
 "ALT Print" "Screenshot active window" "active window only" \
 "CTRL ALT P" "power-menu" "(wlogout)" \
-" L" "screen lock" "(hyprlock)" \
+" L" "screen lock" "(mlock)" \
 "CTRL ALT Del" "Exit Niri" "(NOTE: this closes the session)" \
 " SHIFT F" "Fullscreen" "Toggles to full screen" \
 " CTL F" "Fake Fullscreen" "Toggles to fake full screen" \

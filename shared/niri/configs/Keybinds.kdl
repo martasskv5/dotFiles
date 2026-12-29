@@ -44,7 +44,7 @@ binds {
     Mod+Q repeat=false hotkey-overlay-title="Close window" { close-window; }
     Mod+Shift+Q hotkey-overlay-title="Kill active process" { spawn-sh "$HOME/.config/niri/scripts/KillActiveProcess.sh"; }
     // Mod+L hotkey-overlay-title="Lock screen" { spawn-sh "$HOME/.config/niri/scripts/LockScreen.sh"; }
-    Mod+L hotkey-overlay-title="Lock screen" { spawn-sh "mlock --lock"; }
+    Mod+L hotkey-overlay-title="Lock screen" { spawn-sh "$HOME/.config/niri/scripts/Lock.sh"; }
     // Mod+L hotkey-overlay-title="Lock screen" { spawn-sh "qs -c noctalia-shell ipc call lockScreen lock"; }
     Ctrl+Alt+Delete hotkey-overlay-title="Quit niri" { quit; }
     Mod+Shift+N hotkey-overlay-title="Notifications" { spawn-sh "noctalia msg panel-toggle control-center"; }

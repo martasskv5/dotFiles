@@ -92,23 +92,16 @@ done <<< "$OUTPUTS_TO_DISABLE"
 
 sleep 0.3
 
-# --- START HYPRLOCK IN BACKGROUND ---
-echo "Starting hyprlock in background..."
-hyprlock -c "$HOME/.config/hypr/hyprlock.conf" >/dev/null 2>&1 &
-HYPRLOCK_PID=$!
-echo "Hyprlock PID: $HYPRLOCK_PID"
+# --- LOCK ---
+"$HOME/.config/niri/scripts/Lock.sh"
 
-# Wait for hyprlock to actually start
+# Wait for the unlock
 sleep 0.5
-if ! kill -0 "$HYPRLOCK_PID" 2>/dev/null; then
-	echo "Hyprlock failed to start, restoring outputs..."
-else
-	echo "Waiting for hyprlock to exit..."
-	while kill -0 "$HYPRLOCK_PID" 2>/dev/null; do
-		sleep 0.5
-	done
-	echo "Hyprlock exited at $(date)"
-fi
+echo "Waiting for the unlock..."
+while "$HOME/.config/niri/scripts/Lock.sh" status; do
+	sleep 0.5
+done
+echo "Unlocked at $(date)"
 
 # --- RESTORE OUTPUTS ---
 echo "=== Restoring outputs ==="

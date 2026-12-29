@@ -439,6 +439,33 @@ panel_anchor_bar = "Main"
     open_near_click_control_center = true
     transparency_mode = "glass"
 
+    [shell.session]
+
+        # The built-in lock is hidden, because the lockscreen of Noctalia is disabled
+        [[shell.session.actions]]
+        action = "command"
+        command = "$HOME/.config/niri/scripts/Lock.sh"
+        glyph = "lock"
+        label = "Lock"
+        shortcut = "1"
+
+        [[shell.session.actions]]
+        action = "logout"
+        shortcut = "2"
+
+        # Swayidle locks before the machine sleeps
+        [[shell.session.actions]]
+        action = "suspend"
+        shortcut = "3"
+
+        [[shell.session.actions]]
+        action = "reboot"
+        shortcut = "4"
+
+        [[shell.session.actions]]
+        action = "shutdown"
+        shortcut = "5"
+
 [theme]
 builtin = "Noctalia"
 community_palette = "Monochrome"

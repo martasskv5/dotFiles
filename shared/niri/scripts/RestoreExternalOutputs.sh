@@ -23,32 +23,32 @@ if [[ -z "$session_id" || -z "$profile_file" || ! -f "$profile_file" ]]; then
 fi
 
 # --- WAIT FOR LOCK ---
-# Hyprlock doesn't use loginctl lock-session, so LockedHint stays "no".
-# Instead, we detect lock by checking if hyprlock process is running.
-# We wait up to 30 seconds for hyprlock to start.
+# Neither mlock nor hyprlock sets the LockedHint, so it stays "no".
+# Instead, we detect lock by checking if one of them is running.
+# We wait up to 30 seconds for the lock to start.
 
-echo "Waiting for hyprlock to start..."
+echo "Waiting for the lock to start..."
 lock_attempts=0
 while (( lock_attempts < 300 )); do
-	if pgrep -x hyprlock >/dev/null 2>&1; then
-		echo "Hyprlock detected as running"
+	if "$HOME/.config/niri/scripts/Lock.sh" status; then
+		echo "Lock detected"
 		break
 	fi
 	sleep 0.1
 	((lock_attempts += 1))
 done
 
-if ! pgrep -x hyprlock >/dev/null 2>&1; then
-	echo "Hyprlock not detected after $lock_attempts attempts, cleaning up"
+if ! "$HOME/.config/niri/scripts/Lock.sh" status; then
+	echo "No lock detected after $lock_attempts attempts, cleaning up"
 	rm -f "$profile_file"
 	rm -f "$outputs_state_file"
 	exit 0
 fi
 
 # --- WAIT FOR UNLOCK ---
-# Wait for hyprlock process to exit (user unlocked)
-echo "Waiting for hyprlock to exit (user unlock)..."
-while pgrep -x hyprlock >/dev/null 2>&1; do
+# Wait for the locker to exit (user unlocked)
+echo "Waiting for it to exit (user unlock)..."
+while "$HOME/.config/niri/scripts/Lock.sh" status; do
 	sleep 0.5
 done
 
