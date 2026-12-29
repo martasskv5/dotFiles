@@ -28,3 +28,5 @@ shared/texstudio/packageCache.dat
 shared/texstudio/wordCount.usage
 shared/xnviewmp/Thumb.db
 shared/xnviewmp/XnView.db
+
+migration-audit/*

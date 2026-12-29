@@ -1,0 +1,14 @@
+# The palette. Widgets refer to these names, so a different palette changes everything at once.
+# "#rrggbb", or "#rrggbbaa" with an opacity.
+
+[colors]
+# Behind everything, and what `dim` fades a wallpaper or shader towards
+background = "#11111b"
+text = "#cdd6f4"
+muted = "#9399b2"
+# The input field
+field = "#1e1e2e"
+accent = "#89b4fa"
+error = "#f38ba8"
+# The settings popover; the last two digits are how strongly it tints what is behind it
+panel = "#1e1e2e99"

@@ -16,8 +16,9 @@ plugins=(
 
 source $ZSH/oh-my-zsh.sh
 
-export ANTHROPIC_AUTH_TOKEN="freecc"
-export ANTHROPIC_BASE_URL="http://localhost:8082"
+# export ANTHROPIC_AUTH_TOKEN="freecc"
+# export ANTHROPIC_BASE_URL="http://localhost:8082"
+export CLAUDE_CODE_SUBAGENT_MODEL="sonnet"
 
 # Check archlinux plugin commands here
 # https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/archlinux

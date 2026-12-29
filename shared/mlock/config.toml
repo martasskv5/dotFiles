@@ -1,0 +1,19 @@
+include = ["theme.toml"]
+
+# mlock configuration. Install as /etc/mlock/config.toml, readable by everyone:
+# the lockscreen (your user) and the greeter (greetd's user) share it.
+# Every key is optional; these are the defaults.
+
+[lock]
+# File name below /etc/pam.d
+pam_service = "mlock"
+# Anyone in front of the locked screen can use these: "suspend", "reboot", "poweroff"
+power_actions = ["suspend"]
+
+[greeter]
+# default_user = "alice"   # skips the username prompt
+# Started unless another session is picked in the settings popover
+command = ["start-hyprland"]
+# Put in front of X11 session commands
+x11_wrapper = ["startx", "/usr/bin/env"]
+env = []

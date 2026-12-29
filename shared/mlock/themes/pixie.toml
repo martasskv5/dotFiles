@@ -1,0 +1,84 @@
+# After the hyprlock theme "Pixie": hours above minutes, and a password field that appears on typing.
+#
+# It needs the font Google Sans Flex, and curl for the weather.
+
+[background]
+image = "~/Pictures/wallpapers/anime-girl-with-sword-glasses-4k-wallpaper-uhdpaper.com-697@2@b.jpg"
+blur = 0.0
+dim = 0.4
+
+[colors]
+# Darkens the wallpaper and takes some contrast out of it
+background = "#212121"
+text = "#f5f2e6"
+muted = "#ffffffbf"
+field = "#28261ea6"
+accent = "#fc6806"
+error = "#ff8a70"
+panel = "#28261ea6"
+
+[animation]
+leave = 300
+
+[widgets]
+# The first one that is installed
+font = "Google Sans Flex"
+axes = { ROND = 100 }
+
+[widgets.clock]
+anchor = "center"
+offset = [0, -240]
+size = 187
+weight = 400
+color = "accent"
+format = "%H"
+shadow_color = "#000000/50"
+shadow_blur = 16
+# After the minutes, so that it does not fall through them
+enter = { effect = "slide-down", distance = 420, duration = 900, delay = 120, curve = "overshoot" }
+
+[widgets.labels.minutes]
+anchor = "clock"
+offset = [0, 160]
+size = 187
+weight = 400
+color = "#eab28a"
+format = "%M"
+shadow_color = "#000000/50"
+shadow_blur = 16
+enter = { effect = "slide-down", distance = 420, duration = 900, curve = "overshoot" }
+
+[widgets.date]
+anchor = "center"
+offset = [0, 20]
+size = 21
+color = "muted"
+format = "%A, %B %d"
+enter = { effect = "slide-up", distance = 30, duration = 600, delay = 850 }
+
+# Asks wttr.in, which guesses the place from your IP address. Name one like this: wttr.in/Oslo?format=
+[widgets.labels.weather]
+anchor = "center"
+offset = [0, 50]
+size = 21
+color = "muted"
+command = ["sh", "-c", "t=$(curl -sf --max-time 10 'https://wttr.in/?format=%f') && echo \"Feels like ${t#+}\""]
+interval = 1800
+enter = { effect = "slide-up", distance = 30, duration = 600, delay = 1000 }
+
+[widgets.username]
+visible = false
+
+[widgets.input]
+hide_when_empty = true
+anchor = "center"
+offset = [0, 300]
+width = 280
+height = 60
+radius = 30
+border_width = 0
+dot_size = 15
+dot_spacing = 20
+
+[widgets.settings]
+visible = false

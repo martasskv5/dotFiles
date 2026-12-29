@@ -1,0 +1,59 @@
+# A big clock of frosted glass that grows out of a small pill at the top, and shrinks back into it when
+# you unlock. The pill is the password field, and widens when you type.
+#
+# It needs the font Google Sans Flex, and suits a dark wallpaper.
+
+[background]
+image = "/home/martinko/Pictures/wallpapers/Mountain.png"
+dim = 0.35
+
+[colors]
+background = "#0b0a09"
+text = "#f3ebe2"
+muted = "#d8cfc4"
+field = "#000000"
+error = "#ff9a86"
+
+[animation]
+leave = 550
+
+[widgets]
+font = "Proxima Soft"
+# axes = { ROND = 100 }
+
+[widgets.clock]
+anchor = "center"
+offset = [0, 0]
+size = 300
+weight = 900
+glass = true
+# The opacity is how much of this colour covers the glass
+color = "#f0e4d8/60"
+# From the middle of the pill
+enter = { effect = "slide-down", distance = 482, scale = 0.06, duration = 900 }
+
+[widgets.date]
+visible = false
+
+[widgets.username]
+visible = false
+
+[widgets.input]
+anchor = "top"
+offset = [0, 42]
+idle_width = 52
+width = 260
+height = 32
+radius = 16
+border_width = 0
+size = 15
+dot_size = 8
+dot_spacing = 16
+enter = { effect = "fade", duration = 250 }
+
+[widgets.message]
+offset = [0, 38]
+size = 16
+
+[widgets.settings]
+visible = false

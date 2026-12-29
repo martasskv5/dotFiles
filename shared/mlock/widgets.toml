@@ -1,0 +1,120 @@
+# Look and place of every widget. Every key is optional; these are the defaults.
+#
+# Lengths are pixels on a 1080p output and scale with the real one.
+#
+# anchor    Where the widget goes: "top-left", "top", "top-right", "left", "center", "right",
+#           "bottom-left", "bottom" or "bottom-right" of the screen. Its own matching point is put
+#           there. The date, the username and the message can also be anchored to "clock" or "input",
+#           from the middle of that widget; they then move and scale along with it.
+# offset    [right, down] from the anchor; negative numbers go left and up
+# scale     Size of the whole widget, 0.1 to 10
+# opacity   0 to 1
+# font      Family name; "" uses the one below
+# size      Font size
+# weight    100 (thin) to 900 (black); 400 is regular, 700 bold
+# *color    "#rrggbb", or a name from [colors], optionally with an opacity in percent: "accent/50"
+
+[widgets]
+font = "sans-serif"
+# Both apply to all widgets, on top of their own
+scale = 1.0
+opacity = 1.0
+
+[widgets.clock]
+visible = true
+anchor = "center"
+offset = [0, -173]
+scale = 2.0
+opacity = 1.0
+font = "Proxima Soft"
+size = 128
+weight = 700
+color = "text"
+# strftime format; "%I:%M %p" is a 12-hour clock
+format = "%H:%M"
+
+[widgets.date]
+visible = true
+anchor = "clock"
+offset = [0, 96]
+scale = 1.0
+opacity = 1.0
+font = ""
+size = 26
+weight = 400
+color = "muted"
+format = "%A, %-d %B"
+
+[widgets.username]
+visible = true
+anchor = "input"
+offset = [0, -58]
+scale = 1.0
+opacity = 1.0
+font = ""
+size = 22
+weight = 500
+color = "text"
+
+# Errors, notices and the Caps Lock warning
+[widgets.message]
+visible = true
+anchor = "input"
+offset = [0, 60]
+scale = 1.0
+opacity = 1.0
+font = ""
+size = 18
+weight = 400
+color = "text"
+error_color = "error"
+caps_lock_color = "muted"
+
+[widgets.input]
+hide_when_empty = true
+anchor = "center"
+offset = [0, 130]
+scale = 1.0
+opacity = 1.0
+width = 340
+height = 56
+# Half the height makes a pill
+radius = 28
+fill = "field"
+border_width = 2
+border_color = "muted/35"
+# The border while typing, and after a wrong password
+active_color = "accent"
+error_color = "error"
+font = ""
+size = 20
+weight = 400
+text_color = "text"
+placeholder_color = "muted"
+dot_color = "text"
+dot_size = 10
+# Between the middles of two dots
+dot_spacing = 20
+# How the dots react to a keystroke: "pop", "drop", "pulse" or "none"
+typing_indicator = "pop"
+
+# The settings gear and its popover
+[widgets.settings]
+# false hides only the gear; Ctrl+, still works
+visible = true
+# "top-left", "top-right", "bottom-left" or "bottom-right"
+anchor = "bottom-right"
+# Distance from both screen edges
+margin = 32
+# Scales the popover too
+scale = 1.0
+# Of the gear alone
+opacity = 1.0
+size = 26
+color = "muted"
+# While the popover is open or the pointer is on the gear
+active_color = "text"
+# Of the popover
+font = ""
+# Corner radius of the popover
+radius = 18
