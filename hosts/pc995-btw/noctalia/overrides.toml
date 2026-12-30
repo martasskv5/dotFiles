@@ -21,4 +21,4 @@ name = "local"
 [[plugins.source]]
 kind = "path"
 location = "~/Projects/noctalia-plugins"
-name = "martinko-noctalia-plugins"
+name = "martasskv5"

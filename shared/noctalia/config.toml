@@ -430,7 +430,7 @@ enabled = [
     [[plugins.source]]
     kind = "git"
     location = "https://github.com/martasskv5/noctalia-plugins"
-    name = "martinko-noctalia-plugins"
+    name = "martasskv5"
 
 [shell]
 panel_anchor_bar = "Main"
