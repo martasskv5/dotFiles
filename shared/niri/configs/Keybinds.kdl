@@ -7,6 +7,7 @@ binds {
     // App launchers
     Mod+D hotkey-overlay-title="Launcher" { spawn-sh "pkill rofi || true && rofi -show drun -modi drun,filebrowser,run,window"; }
     Mod+Return hotkey-overlay-title="Terminal" { spawn "kitty"; }
+    Mod+Shift+Return hotkey-overlay-title="Drop terminal" { spawn-sh "$HOME/.cargo/bin/mshell dropdown kitty"; }
     //Mod+E hotkey-overlay-title="File manager" { spawn "thunar"; }
     Mod+E hotkey-overlay-title="File manager" { spawn "luciole"; }
     Mod+B hotkey-overlay-title="Open browser" { spawn "xdg-open" "https://"; }
@@ -17,7 +18,7 @@ binds {
     // Mod+Slash { spawn "~/.local/bin/app-keybinds.sh"; }
  // Depends on noctalia keybind cheatsheet plugin, can be replaced with KeyHints.sh script
     Mod+T hotkey-overlay-title="Change theme" { spawn-sh "$HOME/.config/niri/scripts/ThemeChanger.sh"; }
-    Mod+Shift+Return hotkey-overlay-title="Drop terminal" { spawn-sh "$HOME/.config/niri/scripts/Dropterminal.sh kitty"; }
+    // Mod+Shift+Return hotkey-overlay-title="Drop terminal" { spawn-sh "$HOME/.config/niri/scripts/Dropterminal.sh kitty"; }
     Mod+V hotkey-overlay-title="Clipboard manager" { spawn-sh "$HOME/.config/niri/scripts/ClipManager.sh"; }
     Mod+Alt+E hotkey-overlay-title="Emoji picker" { spawn-sh "$HOME/.config/niri/scripts/RofiEmoji.sh"; }
     Mod+S hotkey-overlay-title="Search" { spawn-sh "$HOME/.config/niri/scripts/RofiSearch.sh"; }
@@ -44,7 +45,8 @@ binds {
     Mod+Q repeat=false hotkey-overlay-title="Close window" { close-window; }
     Mod+Shift+Q hotkey-overlay-title="Kill active process" { spawn-sh "$HOME/.config/niri/scripts/KillActiveProcess.sh"; }
     // Mod+L hotkey-overlay-title="Lock screen" { spawn-sh "$HOME/.config/niri/scripts/LockScreen.sh"; }
-    Mod+L hotkey-overlay-title="Lock screen" { spawn-sh "$HOME/.config/niri/scripts/Lock.sh"; }
+    // Mod+L hotkey-overlay-title="Lock screen" { spawn-sh "$HOME/.config/niri/scripts/Lock.sh"; }
+    Mod+L hotkey-overlay-title="Lock screen" { spawn-sh "$HOME/.cargo/bin/mshell lock"; }
     // Mod+L hotkey-overlay-title="Lock screen" { spawn-sh "qs -c noctalia-shell ipc call lockScreen lock"; }
     Ctrl+Alt+Delete hotkey-overlay-title="Quit niri" { quit; }
     Mod+Shift+N hotkey-overlay-title="Notifications" { spawn-sh "noctalia msg panel-toggle control-center"; }
@@ -63,10 +65,10 @@ binds {
     Mod+Ctrl+Alt+R hotkey-overlay-title="Reset window height" { reset-window-height; }
 
     // Focus movement + Windows-like snap/move on horizontal arrows.
-    Mod+Left hotkey-overlay-title="Snap/move left" { spawn-sh "$HOME/.config/niri/scripts/SnapMoveMonitor.sh left"; }
-    Mod+Right hotkey-overlay-title="Snap/move right" { spawn-sh "$HOME/.config/niri/scripts/SnapMoveMonitor.sh right"; }
-    Mod+Up hotkey-overlay-title="Snap/move up" { spawn-sh "$HOME/.config/niri/scripts/SnapMoveMonitor.sh up"; }
-    Mod+Down hotkey-overlay-title="Snap/move down" { spawn-sh "$HOME/.config/niri/scripts/SnapMoveMonitor.sh down"; }
+    Mod+Left hotkey-overlay-title="Snap/move left" { spawn-sh "$HOME/.cargo/bin/mshell snap left"; }
+    Mod+Right hotkey-overlay-title="Snap/move right" { spawn-sh "$HOME/.cargo/bin/mshell snap right"; }
+    Mod+Up hotkey-overlay-title="Snap/move up" { spawn-sh "$HOME/.cargo/bin/mshell snap up"; }
+    Mod+Down hotkey-overlay-title="Snap/move down" { spawn-sh "$HOME/.cargo/bin/mshell snap down"; }
     Mod+Alt+Left hotkey-overlay-title="Focus column left" { focus-column-left; }
     Mod+Alt+Right hotkey-overlay-title="Focus column right" { focus-column-right; }
     Mod+Alt+Up hotkey-overlay-title="Focus window up" { focus-window-up; }

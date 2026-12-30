@@ -39,4 +39,7 @@ for f in "$repo"/home/.[!.]*; do
 done
 
 systemctl --user daemon-reload 2>/dev/null || true
+# updates the previews of the mlock themes
+git -C "$repo" config core.hooksPath scripts/git-hooks
+
 echo "linked for $host"

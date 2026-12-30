@@ -4,7 +4,7 @@
 # It needs the font Google Sans Flex, and suits a dark wallpaper.
 
 [background]
-image = "/home/martinko/Pictures/wallpapers/Mountain.png"
+image = "~/Pictures/wallpapers/Deep forest with wooden stairs [3840x2160] warm.png"
 dim = 0.35
 
 [colors]
@@ -28,9 +28,11 @@ size = 300
 weight = 900
 glass = true
 # The opacity is how much of this colour covers the glass
-color = "#f0e4d8/60"
+color = "#f0e4d8/50"
 # From the middle of the pill
 enter = { effect = "slide-down", distance = 482, scale = 0.06, duration = 900 }
+shadow_color = "#000000/25"
+shadow_blur = 24
 
 [widgets.date]
 visible = false

@@ -12,6 +12,7 @@ chooser_sort_descending = false
 created_column_width = 156
 grid_icon_size = 256
 group_column_width = 128
+list_icon_size = 32
 location_column_width = 260
 modified_column_width = 156
 name_column_width = 508

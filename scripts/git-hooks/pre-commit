@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# Retakes the preview of every mlock theme that this commit adds or edits, and adds it to the commit.
+# Never stops a commit: if a picture cannot be taken, the old one stays.
+# "git commit --no-verify" skips this.
+
+themes=shared/mlock/themes
+script=shared/niri/scripts/MlockPreview.sh
+
+cd "$(git rev-parse --show-toplevel)" || exit 0
+mapfile -d '' -t edited < <(git diff --cached --name-only --no-renames --diff-filter=AM -z -- ":(glob)$themes/*.toml")
+((${#edited[@]})) || exit 0
+
+tmp=$(mktemp -d) || exit 0
+trap 'rm -rf "$tmp"' EXIT
+# The staged version, which can differ from the one in the folder.
+git ls-files -z -- ":(glob)shared/mlock/**/*.toml" | git checkout-index -z --stdin --prefix="$tmp/"
+
+names=()
+for file in "${edited[@]}"; do names+=("$(basename "$file" .toml)"); done
+echo "mlock: taking previews of ${names[*]}"
+THEMES="$tmp/$themes" "$script" "${names[@]}" >/dev/null
+
+for name in "${names[@]}"; do
+    [[ -f "$tmp/$themes/$name.png" ]] || { echo "mlock: the preview of $name was not updated"; continue; }
+    cp "$tmp/$themes/$name.png" "$themes/$name.png"
+    case ${GIT_INDEX_FILE##*/} in
+    # "git commit FILE" uses an index of its own; adding to it would confuse the real one.
+    next-index-*) echo "mlock: also commit $themes/$name.png" ;;
+    *) git add -- "$themes/$name.png" ;;
+    esac
+done
+exit 0
