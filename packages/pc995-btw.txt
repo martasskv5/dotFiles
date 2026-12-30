@@ -1,0 +1,206 @@
+# Packages for pc995-btw only. Kept by `mshell install` and `mshell remove`.
+# `## Name` starts a category, `# redundant: <why>` keeps a package from being installed on new devices.
+
+## Essentials
+pnpm
+rustup
+uv
+zed
+
+## Base system
+accountsservice
+bash-completion
+btrfs-assistant
+cryptsetup
+device-mapper
+diffutils
+dmraid
+dosfstools
+e2fsprogs
+f2fs-tools
+fsarchiver
+inetutils
+jfsutils
+less
+logrotate
+lsb-release
+lvm2
+man-db
+man-pages
+mdadm
+mtools
+nano-syntax-highlighting
+nilfs-utils
+perl
+pkgfile
+plocate
+realtime-privileges
+rebuild-detector
+rsync
+s-nail
+sg3_utils
+shelly
+snapper
+sysfsutils
+texinfo
+tpm2-tools
+ufw-extras
+which
+xfsprogs
+
+## CachyOS
+cachyos-eac-grub-hook
+cachyos-eac-signing-key
+cachyos-fish-config
+cachyos-grub-theme
+cachyos-micro-settings
+cachyos-niri-noctalia
+cachyos-packageinstaller
+cachyos-plymouth-bootanimation
+cachyos-plymouth-theme
+cachyos-wallpapers
+cachyos-zsh-config
+chwd
+
+## Boot and kernel
+efitools
+grub-btrfs-support
+grub-hook
+linux-cachyos
+linux-cachyos-eac
+linux-cachyos-eac-nvidia-open
+linux-cachyos-eac-r8125
+linux-cachyos-headers
+linux-cachyos-lts
+linux-cachyos-lts-headers
+linux-cachyos-lts-nvidia-open
+linux-cachyos-nvidia-open
+mkinitcpio
+sbsigntools
+systemd-boot-cachyos-signed
+
+## Hardware and drivers
+alsa-plugins
+amd-ucode
+bluez-hid2hci
+bluez-libs
+bluez-obex
+cups-filters
+cups-pdf
+dmidecode
+egl-wayland
+foomatic-db-gutenprint-ppds
+foomatic-db-nonfree-ppds
+foomatic-db-ppds
+gsfonts
+gutenprint
+hdparm
+hwdetect
+hwinfo
+lib32-opencl-nvidia
+lib32-vulkan-icd-loader
+libva-nvidia-driver
+lsscsi
+mesa-utils
+nvidia-settings
+nvidia-utils
+opencl-nvidia
+r8125-dkms
+smartmontools
+solaar
+system-config-printer
+upower
+usb_modeswitch
+usbutils
+vulkan-icd-loader
+
+## Desktop
+flat-remix
+flat-remix-gtk
+libgsf
+libopenraw
+poppler-glib
+xprintidle
+zenity
+
+## Apps
+ai.storyteller.craft-anything
+alacritty # redundant: kitty does it
+ktouch
+mission-center # redundant: gnome-system-monitor does it
+
+## Media and graphics
+ai.storyteller.soundcraft
+blender
+gst-plugins-bad
+gst-plugins-ugly
+libdvdcss
+perl-image-exiftool
+
+## Games
+epic-games-launcher-bin
+mangohud
+
+## Development
+aspnet-runtime-10.0
+aspnet-targeting-pack-10.0
+cargo:rustlings
+cloc
+dotnet-sdk-10.0
+dotnet:dotnet-script
+dotnet:nswag.consolecore
+infisical-bin
+meld
+mold
+ollama
+perf
+pnpm:@angular/cli
+pnpm:cline
+pnpm:opencode-omniroute-auth
+rscode-bin # redundant: conflicts with rscode
+uv:repowise # installed with fastembed
+uv:ruff
+uv:ty
+
+## CLI tools
+duf
+glances
+pv
+tree
+ttyd
+vim # redundant: neovim does it, and cachyos-zsh-config brings it anyway
+
+## Utilities
+f3
+unrar
+
+## Network
+dnsmasq
+modemmanager
+netctl # redundant: conflicts with networkmanager
+networkmanager-openvpn
+nfs-utils
+openldap
+stunner
+swaks
+websocat
+wpa_supplicant
+xl2tpd
+
+## Documents and LaTeX
+mermaid-cli
+texlive-fontsrecommended
+uv:pptx2markdown
+uv:zensical
+
+## Fonts
+awesome-terminal-fonts
+cantarell-fonts
+noto-fonts-cjk
+ttf-bitstream-vera
+ttf-dejavu
+ttf-geist
+ttf-liberation
+ttf-meslo-nerd
+ttf-opensans
+ttf-plus-jakarta-sans

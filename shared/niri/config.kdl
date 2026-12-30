@@ -26,3 +26,5 @@ include optional=true "~/.config/host/niri/wallust.kdl"
 include optional=true "~/.config/host/niri/overrides.kdl"
 // The animation template, which may set its own slowdown.
 include optional=true "~/.config/host/niri/WindowAnimations.kdl"
+// Written by "mshell toggle". Last, so that it wins.
+include optional=true "~/.local/state/mshell/toggle.kdl"

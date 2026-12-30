@@ -445,7 +445,7 @@ panel_anchor_bar = "Main"
         # The built-in lock is hidden, because the lockscreen of Noctalia is disabled
         [[shell.session.actions]]
         action = "command"
-        command = "$HOME/.config/niri/scripts/Lock.sh"
+        command = "$HOME/.cargo/bin/mshell lock"
         glyph = "lock"
         label = "Lock"
         shortcut = "1"

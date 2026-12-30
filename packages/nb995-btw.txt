@@ -1,0 +1,123 @@
+# Packages for nb995-btw only. Kept by `mshell install` and `mshell remove`.
+# `## Name` starts a category, `# redundant: <why>` keeps a package from being installed on new devices.
+
+## Essentials
+gnome-keyring
+google-chrome
+xdg-desktop-portal-gnome
+xdg-desktop-portal-gtk
+
+## Base system
+expac
+libnewt
+zram-generator
+
+## CachyOS
+ananicy-cpp
+cachyos-ananicy-rules
+
+## Boot and kernel
+linux
+linux-cachyos-bore
+linux-cachyos-bore-headers
+linux-g14
+linux-g14-headers
+linux-headers
+plymouth-theme-arch10
+
+## Hardware and drivers
+asusctl
+dsbattery
+i7z
+intel-gpu-tools
+intel-ucode
+nvidia-open-dkms
+r8168-dkms
+rog-control-center
+supergfxctl
+
+## Desktop
+gvfs
+hyprdynamicmonitors-bin # redundant: only for Hyprland, kanshi does it
+lightdm # redundant: conflicts with greetd, which starts mlock
+lightdm-gtk-greeter # redundant: only for lightdm
+openbox
+pixie-sddm-git # redundant: only for sddm
+
+## Apps
+cachy-browser
+freeshow-bin
+kicad
+kicad-library
+kicad-library-3d
+simulide
+vencord-installer-cli-bin
+weylus-bin
+xournalpp
+
+## Media and graphics
+audacity
+go-chromecast-git
+krita
+libpulse
+mkchromecast-git
+obs-move-transition
+pipewire-jack
+vlc-plugin-x265
+
+## Games
+gamescope
+wine
+
+## Development
+android-apktool
+android-tools
+apachedirectorystudio
+clang
+docker-compose
+dotnet-host-bin
+gcc
+go
+gradle
+infisical
+make
+mosquitto
+packettracer
+podman
+podman-compose
+powershell
+python-ldap3
+python-matplotlib
+redisinsight
+rustrover
+rustrover-jre
+tty0tty
+vmware-keymaps
+vmware-workstation
+
+## CLI tools
+entr
+hollywood
+pokemon-colorscripts-git
+
+## Utilities
+inxi
+
+## Network
+cifs-utils
+lamco-rdp-server
+linux-wifi-hotspot
+lldap-bin
+nethogs
+samba
+socat
+spoofdpi-bin
+xrdp
+
+## Documents and LaTeX
+biber
+tectonic
+texlive-bibtexextra
+
+## Fonts
+ttf-fantasque-nerd

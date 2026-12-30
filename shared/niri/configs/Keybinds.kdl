@@ -16,7 +16,7 @@ binds {
     Mod+G hotkey-overlay-title="Toggle Wayscriber" { spawn "wayscriber" "--daemon-toggle"; }
 
     // Hypr script integrations
-    Mod+A hotkey-overlay-title="Toggle overview" { spawn-sh "$HOME/.config/niri/scripts/OverviewToggle.sh"; }
+    Mod+A hotkey-overlay-title="Toggle overview" { toggle-overview; }
     Mod+H hotkey-overlay-title="Key hints" { spawn-sh "noctalia msg panel-toggle martasskv5/keybind-cheatsheet-extra:cheatsheet"; }
     // Mod+Slash { spawn "~/.local/bin/app-keybinds.sh"; }
  // Depends on noctalia keybind cheatsheet plugin, can be replaced with KeyHints.sh script
@@ -29,7 +29,7 @@ binds {
     Mod+Ctrl+S hotkey-overlay-title="Window switcher" { spawn-sh "rofi -show window"; }
     // Mod+Shift+K hotkey-overlay-title="Show keybind list" { spawn-sh "$HOME/.config/niri/scripts/KeyBinds.sh"; }
     Mod+Alt+R hotkey-overlay-title="Refresh session" { spawn-sh "$HOME/.config/niri/scripts/Refresh.sh"; }
-    Mod+Shift+G hotkey-overlay-title="Toggle game mode" { spawn-sh "$HOME/.config/niri/scripts/GameMode.sh"; }
+    Mod+Shift+G hotkey-overlay-title="Toggle game mode" { spawn-sh "$HOME/.cargo/bin/mshell toggle game"; }
     // Mod+Alt+L { spawn-sh "$HOME/.config/niri/scripts/ChangeLayout.sh"; }
     // Mod+Ctrl+B { spawn-sh "$HOME/.config/niri/scripts/WaybarStyles.sh"; }
     // Mod+Alt+B { spawn-sh "$HOME/.config/niri/scripts/WaybarLayout.sh"; }
@@ -40,11 +40,11 @@ binds {
     //Mod+W hotkey-overlay-title="Select wallpaper" { spawn-sh "$HOME/.config/niri/UserScripts/WallpaperSelect.sh"; }
     Mod+W hotkey-overlay-title="Select wallpaper" { spawn-sh "noctalia msg panel-toggle martasskv5/wallpaper-select:picker"; }
     Mod+Shift+W hotkey-overlay-title="Wallpaper effects" { spawn-sh "$HOME/.config/niri/UserScripts/WallpaperEffects.sh"; }
-    Ctrl+Alt+W hotkey-overlay-title="Random wallpaper" { spawn-sh "$HOME/.config/niri/UserScripts/WallpaperRandom.sh"; }
+    Ctrl+Alt+W hotkey-overlay-title="Random wallpaper" { spawn "noctalia" "msg" "plugin" "martasskv5/wallpaper-select:daemon" "all" "random"; }
 
     // Session / system
     Mod+Q repeat=false hotkey-overlay-title="Close window" { close-window; }
-    Mod+Shift+Q hotkey-overlay-title="Kill active process" { spawn-sh "$HOME/.config/niri/scripts/KillActiveProcess.sh"; }
+    Mod+Shift+Q hotkey-overlay-title="Kill active process" { spawn-sh "$HOME/.cargo/bin/mshell kill"; }
     // Mod+L hotkey-overlay-title="Lock screen" { spawn-sh "$HOME/.config/niri/scripts/LockScreen.sh"; }
     // Mod+L hotkey-overlay-title="Lock screen" { spawn-sh "$HOME/.config/niri/scripts/Lock.sh"; }
     Mod+L hotkey-overlay-title="Lock screen" { spawn-sh "$HOME/.cargo/bin/mshell lock"; }
@@ -121,24 +121,24 @@ binds {
     Mod+Shift+0 hotkey-overlay-title="Send to workspace 10" { move-column-to-workspace 10; }
 
     // Media and hardware keys
-    XF86AudioRaiseVolume allow-when-locked=true hotkey-overlay-title="Volume up" { spawn-sh "$HOME/.config/niri/scripts/Volume.sh --inc"; }
-    XF86AudioLowerVolume allow-when-locked=true hotkey-overlay-title="Volume down" { spawn-sh "$HOME/.config/niri/scripts/Volume.sh --dec"; }
-    XF86AudioMute allow-when-locked=true hotkey-overlay-title="Toggle mute" { spawn-sh "$HOME/.config/niri/scripts/Volume.sh --toggle"; }
-    XF86AudioMicMute allow-when-locked=true hotkey-overlay-title="Toggle mic mute" { spawn-sh "$HOME/.config/niri/scripts/Volume.sh --toggle-mic"; }
+    XF86AudioRaiseVolume allow-when-locked=true hotkey-overlay-title="Volume up" { spawn "noctalia" "msg" "volume-up"; }
+    XF86AudioLowerVolume allow-when-locked=true hotkey-overlay-title="Volume down" { spawn "noctalia" "msg" "volume-down"; }
+    XF86AudioMute allow-when-locked=true hotkey-overlay-title="Toggle mute" { spawn "noctalia" "msg" "volume-mute"; }
+    XF86AudioMicMute allow-when-locked=true hotkey-overlay-title="Toggle mic mute" { spawn "noctalia" "msg" "mic-mute"; }
 
-    XF86AudioPlay allow-when-locked=true hotkey-overlay-title="Play/pause media" { spawn-sh "$HOME/.config/niri/scripts/MediaCtrl.sh --pause"; }
-    XF86AudioPause allow-when-locked=true hotkey-overlay-title="Play/pause media" { spawn-sh "$HOME/.config/niri/scripts/MediaCtrl.sh --pause"; }
-    XF86AudioNext allow-when-locked=true hotkey-overlay-title="Next track" { spawn-sh "$HOME/.config/niri/scripts/MediaCtrl.sh --nxt"; }
-    XF86AudioPrev allow-when-locked=true hotkey-overlay-title="Previous track" { spawn-sh "$HOME/.config/niri/scripts/MediaCtrl.sh --prv"; }
-    XF86AudioStop allow-when-locked=true hotkey-overlay-title="Stop media" { spawn-sh "$HOME/.config/niri/scripts/MediaCtrl.sh --stop"; }
+    XF86AudioPlay allow-when-locked=true hotkey-overlay-title="Play/pause media" { spawn "noctalia" "msg" "media" "toggle"; }
+    XF86AudioPause allow-when-locked=true hotkey-overlay-title="Play/pause media" { spawn "noctalia" "msg" "media" "toggle"; }
+    XF86AudioNext allow-when-locked=true hotkey-overlay-title="Next track" { spawn "noctalia" "msg" "media" "next"; }
+    XF86AudioPrev allow-when-locked=true hotkey-overlay-title="Previous track" { spawn "noctalia" "msg" "media" "previous"; }
+    XF86AudioStop allow-when-locked=true hotkey-overlay-title="Stop media" { spawn "noctalia" "msg" "media" "stop"; }
 
-    XF86MonBrightnessUp allow-when-locked=true hotkey-overlay-title="Brightness up" { spawn-sh "$HOME/.config/niri/scripts/Brightness.sh --inc"; }
-    XF86MonBrightnessDown allow-when-locked=true hotkey-overlay-title="Brightness down" { spawn-sh "$HOME/.config/niri/scripts/Brightness.sh --dec"; }
+    XF86MonBrightnessUp allow-when-locked=true hotkey-overlay-title="Brightness up" { spawn "noctalia" "msg" "brightness-up"; }
+    XF86MonBrightnessDown allow-when-locked=true hotkey-overlay-title="Brightness down" { spawn "noctalia" "msg" "brightness-down"; }
 
     // Screenshots
     Print hotkey-overlay-title="Screenshot" { screenshot; }
-    Mod+Print hotkey-overlay-title="Screenshot now" { spawn-sh "$HOME/.config/niri/scripts/ScreenShot.sh --now"; }
-    Mod+Shift+S hotkey-overlay-title="Screenshot area" { spawn-sh "$HOME/.config/niri/scripts/ScreenShot.sh --area"; }
+    Mod+Print hotkey-overlay-title="Screenshot now" { screenshot-screen show-pointer=false; }
+    Mod+Shift+S hotkey-overlay-title="Screenshot area" { screenshot show-pointer=false; }
     Mod+Ctrl+Print hotkey-overlay-title="Screenshot in 5s" { spawn-sh "$HOME/.config/niri/scripts/ScreenShot.sh --in5"; }
     Alt+Print hotkey-overlay-title="Screenshot window" { screenshot-window; }
 

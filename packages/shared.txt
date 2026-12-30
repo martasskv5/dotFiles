@@ -1,0 +1,316 @@
+# Packages for all devices. Kept by `mshell install` and `mshell remove`.
+# `## Name` starts a category, `# redundant: <why>` keeps a package from being installed on new devices.
+
+## Essentials
+awww
+bitwarden
+git
+greetd
+hyprlock
+hyprpolkitagent
+kitty
+neovim
+networkmanager
+niri
+noctalia
+pipewire
+pipewire-alsa
+pipewire-pulse
+sddm # redundant: mlock with greetd replaced it
+starship
+swayidle
+thunar
+vicinae-bin
+visual-studio-code-bin
+wireplumber
+xwayland-satellite
+yay
+zen-browser-bin
+zsh
+
+## Base system
+base
+base-devel
+btrfs-progs
+chrony # redundant: conflicts with systemd-timesyncd
+debtap
+decman # redundant: mshell replaced it
+downgrade
+exfatprogs
+firewall-config # redundant: only for firewalld
+firewalld # redundant: conflicts with ufw
+flatpak
+linux-firmware
+nano
+ntfs-3g
+ntfsprogs
+pacman-contrib
+reflector
+snappers
+sudo
+ufw
+xdg-user-dirs
+yadm # redundant: mshell link and collect replaced it
+
+## CachyOS
+cachyos-hello
+cachyos-hooks
+cachyos-kernel-manager
+cachyos-keyring
+cachyos-mirrorlist
+cachyos-rate-mirrors
+cachyos-settings
+cachyos-v3-mirrorlist
+cachyos-v4-mirrorlist
+
+## Boot and kernel
+efibootmgr
+grub
+os-prober
+plymouth
+sbctl
+
+## Hardware and drivers
+alsa-firmware
+alsa-utils
+auto-cpufreq # redundant: conflicts with power-profiles-daemon, which noctalia and game mode use
+bluez
+bluez-utils
+bolt
+brightnessctl
+ccid
+coolercontrol
+cpupower
+cups
+ddcutil
+displaylink
+envycontrol # redundant: conflicts with supergfxctl of nb995-btw
+faustus-hyperkvm-dkms-git
+foomatic-db
+foomatic-db-engine
+foomatic-db-nonfree
+fwupd
+ghostscript
+lact
+lib32-nvidia-utils
+libinput-tools
+lshw
+nvidia-prime
+opentabletdriver
+pcsc-tools
+power-profiles-daemon
+powertop
+sof-firmware
+thermald
+vulkan-tools
+
+## Desktop
+blueman
+cage
+cliphist # redundant: noctalia has the clipboard
+ffmpegthumbnailer
+grim
+gromit-mpx # redundant: wayscriber-bin does it
+gtk-engine-murrine
+gvfs-afc
+gvfs-mtp
+hypridle # redundant: swayidle does it
+hyprland
+hyprpicker
+hyprshot # redundant: niri takes the screenshots
+kanshi
+ksshaskpass
+kvantum
+layer-shell-qt5
+mpvpaper
+network-manager-applet
+niri-settings-git
+nirimod-git # redundant: niri-settings-git does it
+nwg-displays
+nwg-look
+pamixer
+pavucontrol
+playerctl
+qt5-quickcontrols2
+qt5-wayland
+qt5ct
+qt6-5compat
+qt6-tools
+qt6-virtualkeyboard
+qt6ct
+rofi
+satty # redundant: swappy does it
+sddm-silent-theme # redundant: only for sddm
+slurp
+spicetify-cli
+swappy
+swaync # redundant: conflicts with noctalia, which shows the notifications
+thunar-archive-plugin
+thunar-volman
+tumbler
+wallust
+wayland-utils
+waypaper-git # redundant: noctalia chooses the wallpaper
+wayscriber-bin
+wdisplays-persistent
+weston
+wl-mirror
+wlogout # redundant: noctalia has the session menu
+wlopm
+wlr-randr
+wlsunset # redundant: conflicts with the night light of noctalia
+xdg-desktop-portal-hyprland
+xdg-desktop-portal-wlr
+xorg-server-xephyr
+xorg-xhost
+yad
+
+## Apps
+android-file-transfer
+artcraft-launcher
+discord
+disig-web-signer
+filezilla
+font-manager
+gnome-system-monitor
+hunspell-sk
+kdeconnect
+keepass
+libreoffice-fresh
+localsend
+luciole-git
+mousepad
+obsidian
+openboard
+qalculate-gtk
+qbittorrent
+thunderbird
+xarchiver
+
+## Media and graphics
+distroav
+gimp
+gst-libav
+gst-plugin-pipewire
+imagemagick
+inkscape
+libspng
+loupe
+mpv
+mpv-mpris
+ndi-sdk
+obs-studio
+python-pychromecast
+qpwgraph
+spotify
+vlc
+vlc-plugins-all
+xnviewmp
+yt-dlp
+
+## Games
+lutris
+osu-lazer-bin
+protonup-qt
+steam
+winetricks
+
+## Development
+cmake
+docker
+dotnet-runtime-10.0
+dotnet-targeting-pack-10.0
+jadx
+lazygit
+mercurial
+opencode
+pyside6
+python-pip
+python-pyquery # redundant: only the old weather script used it
+scrcpy
+strace
+t3-code-bin
+tree-sitter-cli
+
+## CLI tools
+bat
+bc
+btop
+cava
+chafa
+cli-visualizer # redundant: cava does it
+cmatrix
+eza
+fastfetch
+fd
+figlet
+fzf
+gdu
+inotify-tools
+jq
+keychain
+lsd # redundant: eza does it
+mc
+micro
+ncdu # redundant: gdu does it
+nvtop
+ripgrep
+tty-clock
+yazi
+yq
+zoxide
+zsh-completions
+
+## Utilities
+7zip
+aria2
+rclone
+unzip
+wget
+
+## Network
+arp-scan
+bind
+dhcpcd # redundant: conflicts with networkmanager
+ethtool
+freerdp
+gnome-network-displays-git
+iperf3
+iwd # redundant: networkmanager uses wpa_supplicant
+libvncserver
+netbird
+nmap
+nss-mdns
+openbsd-netcat
+openssh
+remmina
+sshfs
+tcpdump
+wayvnc
+xpra
+
+## Documents and LaTeX
+dvisvgm
+pandoc-cli
+plantuml
+texlive-binextra
+texlive-langczechslovak
+texlive-latex
+texlive-latexextra
+texlive-latexrecommended
+texlive-luatex
+texlive-mathscience
+texstudio
+
+## Fonts
+adobe-source-code-pro-fonts
+noto-fonts
+noto-fonts-emoji
+otf-font-awesome
+otf-monaspace-nerdfonts
+ttf-droid
+ttf-fira-code
+ttf-jetbrains-mono
+ttf-jetbrains-mono-nerd
+ttf-montserrat
+ttf-victor-mono
