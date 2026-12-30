@@ -19,7 +19,8 @@ binds {
  // Depends on noctalia keybind cheatsheet plugin, can be replaced with KeyHints.sh script
     Mod+T hotkey-overlay-title="Change theme" { spawn-sh "$HOME/.config/niri/scripts/ThemeChanger.sh"; }
     // Mod+Shift+Return hotkey-overlay-title="Drop terminal" { spawn-sh "$HOME/.config/niri/scripts/Dropterminal.sh kitty"; }
-    Mod+V hotkey-overlay-title="Clipboard manager" { spawn-sh "$HOME/.config/niri/scripts/ClipManager.sh"; }
+    // Mod+V hotkey-overlay-title="Clipboard manager" { spawn-sh "$HOME/.config/niri/scripts/ClipManager.sh"; }
+    Mod+V hotkey-overlay-title="Clipboard manager" { spawn-sh "noctalia msg panel-toggle clipboard"; }
     Mod+Alt+E hotkey-overlay-title="Emoji picker" { spawn-sh "$HOME/.config/niri/scripts/RofiEmoji.sh"; }
     Mod+S hotkey-overlay-title="Search" { spawn-sh "$HOME/.config/niri/scripts/RofiSearch.sh"; }
     Mod+Ctrl+S hotkey-overlay-title="Window switcher" { spawn-sh "rofi -show window"; }
@@ -50,7 +51,8 @@ binds {
     // Mod+L hotkey-overlay-title="Lock screen" { spawn-sh "qs -c noctalia-shell ipc call lockScreen lock"; }
     Ctrl+Alt+Delete hotkey-overlay-title="Quit niri" { quit; }
     Mod+Shift+N hotkey-overlay-title="Notifications" { spawn-sh "noctalia msg panel-toggle control-center"; }
-    Mod+Shift+E hotkey-overlay-title="Quick settings" { spawn-sh "$HOME/.config/niri/scripts/Kool_Quick_Settings.sh"; }
+    // Mod+Shift+E hotkey-overlay-title="Quick settings" { spawn-sh "$HOME/.config/niri/scripts/Kool_Quick_Settings.sh"; }
+    Mod+Shift+E hotkey-overlay-title="Quick settings" { spawn-sh "noctalia msg panel-toggle martasskv5/msettings:panel"; }
     // Ctrl+Alt+P hotkey-overlay-title="Power menu" { spawn-sh "$HOME/.config/niri/scripts/Wlogout.sh"; }
     Ctrl+Alt+P hotkey-overlay-title="Power menu" { spawn-sh "noctalia msg panel-toggle session"; }
     Mod+Shift+P hotkey-overlay-title="Power off monitors" { power-off-monitors; }
