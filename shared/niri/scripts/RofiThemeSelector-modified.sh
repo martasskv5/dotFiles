@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # /* ---- 💫 https://github.com/JaKooLit 💫 ---- */  ##
-# A modified version of Rofi-Theme-Selector, concentrating only on ~/.local and also, applying only 10 @themes in ~/.config/rofi/config.rasi
+# A modified version of Rofi-Theme-Selector, concentrating only on ~/.local and also, applying only 10 @themes in ~/.config/host/rofi/theme.rasi
 # as opposed to continous adding of //@theme
 
 # This code is released in public domain by Dave Davenport <qball@gmpclient.org>
@@ -37,7 +37,10 @@ fi
 
 TMP_CONFIG_FILE=$(${MKTEMP}).rasi
 #rofi_theme_dir="${HOME}/.local/share/rofi/themes"
-rofi_config_file="${XDG_CONFIG_HOME:-${HOME}/.config}/rofi/config.rasi"
+# The choice of this device, loaded by config.rasi
+rofi_config_file="${XDG_CONFIG_HOME:-${HOME}/.config}/host/rofi/theme.rasi"
+mkdir -p "${rofi_config_file%/*}"
+touch "$rofi_config_file"
 
 ##
 # Array with parts to the found themes.
@@ -72,7 +75,7 @@ find_themes() {
 }
 
 ##
-# Function to add or update theme in the config.rasi
+# Function to add or update theme in the theme.rasi
 ##
 add_theme_to_config() {
     local theme_name="$1"

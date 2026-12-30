@@ -5,7 +5,7 @@
 # --- Configuration ---
 ROFI_THEMES_DIR_CONFIG="$HOME/.config/rofi/themes"
 ROFI_THEMES_DIR_LOCAL="$HOME/.local/share/rofi/themes"
-ROFI_CONFIG_FILE="$HOME/.config/rofi/config.rasi"
+ROFI_CONFIG_FILE="$HOME/.config/host/rofi/theme.rasi" # The choice of this device, loaded by config.rasi
 ROFI_THEME_FOR_THIS_SCRIPT="$HOME/.config/rofi/config-rofi-theme.rasi" # A separate rofi theme for the picker itself
 IDIR="$HOME/.config/swaync/images"                                     # For notifications
 
@@ -65,6 +65,8 @@ apply_rofi_theme_to_config() {
 # --- Main Script Execution ---
 
 # Check for required directories and files
+mkdir -p "${ROFI_CONFIG_FILE%/*}"
+touch "$ROFI_CONFIG_FILE"
 if [ ! -d "$ROFI_THEMES_DIR_CONFIG" ] && [ ! -d "$ROFI_THEMES_DIR_LOCAL" ]; then
   notify_user "$IDIR/error.png" "E-R-R-O-R" "No Rofi themes directory found."
   exit 1

@@ -1,0 +1,30 @@
+// Sizes and effects of this device. Edited by the Decorations page of msettings.
+// The colors come from wallust.kdl.
+
+layout {
+    gaps 4
+
+    focus-ring {
+        on
+        width 1
+    }
+
+    shadow {
+        on
+        softness 18
+        spread 3
+        offset x=0 y=3
+    }
+}
+
+window-rule {
+    geometry-corner-radius 10
+    clip-to-geometry true
+}
+
+blur {
+    passes 2
+    offset 1.5
+    noise 0.01
+    saturation 1.1
+}

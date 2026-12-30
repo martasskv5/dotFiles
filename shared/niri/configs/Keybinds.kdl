@@ -12,6 +12,9 @@ binds {
     Mod+E hotkey-overlay-title="File manager" { spawn "luciole"; }
     Mod+B hotkey-overlay-title="Open browser" { spawn "xdg-open" "https://"; }
 
+    Alt+Space hotkey-overlay-title="Vicinae" { spawn "vicinae" "open"; }
+    Mod+G hotkey-overlay-title="Toggle Wayscriber" { spawn "wayscriber" "--daemon-toggle"; }
+
     // Hypr script integrations
     Mod+A hotkey-overlay-title="Toggle overview" { spawn-sh "$HOME/.config/niri/scripts/OverviewToggle.sh"; }
     Mod+H hotkey-overlay-title="Key hints" { spawn-sh "noctalia msg panel-toggle martasskv5/keybind-cheatsheet-extra:cheatsheet"; }

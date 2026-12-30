@@ -1,6 +1,6 @@
-hosts/*/niri/wallust.kdl
-hosts/*/kitty/colors.conf
-hosts/*/rofi/colors.rasi
+# hosts/*/niri/wallust.kdl
+# hosts/*/kitty/colors.conf
+# hosts/*/rofi/colors.rasi
 shared/cava/config
 shared/hyprlock/colors.conf
 shared/luciole/colors.toml

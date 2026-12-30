@@ -1,0 +1,19 @@
+// Mouse, touchpad and keyboard of this device. Edited by the Input page of msettings.
+// niri takes a mouse or touchpad block as a whole: options that are not in it go back to the
+// defaults of niri, not to those in the shared SystemSettings.kdl.
+
+input {
+    mouse {
+        // -1.0 to 1.0, 0.0 is the default.
+        accel-speed -0.2
+
+        // "flat" disables acceleration, "adaptive" is the default.
+        accel-profile "flat"
+    }
+
+    touchpad {
+        accel-speed 0.0
+        tap
+        natural-scroll
+    }
+}

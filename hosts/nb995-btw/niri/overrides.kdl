@@ -1,1 +1,5 @@
-include optional=true "wallust.kdl"
+// Anything else that only this device needs.
+
+debug {
+    render-drm-device "/dev/dri/renderD129"
+}

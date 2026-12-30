@@ -1,0 +1,29 @@
+// Looks that are the same on every device. Gaps, corners, focus ring, shadow and blur are in
+// ~/.config/host/niri/Decorations.kdl, and the colors in wallust.kdl next to it.
+
+// Ask clients to omit client-side decorations where possible.
+// This helps remove extra title/header bars on apps like kitty/spotify.
+prefer-no-csd
+
+layout {
+    background-color "transparent"
+}
+
+// Set the regular wallpaper on the backdrop.
+layer-rule {
+    match namespace="^noctalia-wallpaper*"
+    place-within-backdrop true
+}
+
+// Disable the workspace shadows in the overview.
+overview {
+    workspace-shadow {
+        off
+    }
+}
+
+// Block out mako notifications from screencasts.
+layer-rule {
+    match namespace="^notifications$"
+    block-out-from "screencast"
+}

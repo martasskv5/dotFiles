@@ -1,0 +1,72 @@
+{
+  "dark": {
+    "error": "#FFB4AB",
+    "hover": "#A34190",
+    "on_error": "#690005",
+    "on_hover": "#FFDDF1",
+    "on_primary": "#30128E",
+    "on_secondary": "#312B54",
+    "on_surface": "#E5E0EB",
+    "on_surface_variant": "#C9C4D5",
+    "on_tertiary": "#5E0053",
+    "outline_variant": "#484553",
+    "primary": "#C9BEFF",
+    "secondary": "#C9C0F4",
+    "surface": "#141219",
+    "surface_container": "#201F26",
+    "terminal": {
+      "background": "#000000",
+      "foreground": "#e5e0eb",
+      "cursor": "#e5e0eb",
+      "cursor_text": "#000000",
+      "selection_bg": "#484553",
+      "selection_fg": "#c9c4d5",
+      "normal": {
+        "black": "#1c1c1c",
+        "red": "#ff5a52",
+        "green": "#22d60a",
+        "yellow": "#f7cf00",
+        "blue": "#4fabff",
+        "magenta": "#f266f5",
+        "cyan": "#12d8d8",
+        "white": "#dddddd"
+      },
+      "bright": {
+        "black": "#9a9a9a",
+        "red": "#ff8a84",
+        "green": "#4dff33",
+        "yellow": "#ffe54a",
+        "blue": "#8cc9ff",
+        "magenta": "#ff96ff",
+        "cyan": "#6bffff",
+        "white": "#ffffff"
+      }
+    },
+    "tertiary": "#FFACE7"
+  },
+  "version": 2,
+  "wallpapers": [
+    "~/Pictures/wallpapers/Frieren.jpg"
+  ],
+  "desktop": {
+    "background": "#101012",
+    "foreground": "#e9e3ef",
+    "cursor": "#968fb8",
+    "color0": "#39383b",
+    "color8": "#96909d",
+    "color1": "#2f2a5d",
+    "color9": "#3e387c",
+    "color2": "#322d61",
+    "color10": "#423c81",
+    "color3": "#5c5492",
+    "color11": "#7a70c3",
+    "color4": "#625a9a",
+    "color12": "#8378cd",
+    "color5": "#9c6a6a",
+    "color13": "#d08d8d",
+    "color6": "#90839e",
+    "color14": "#c0aed2",
+    "color7": "#d7cee0",
+    "color15": "#d7cee0"
+  }
+}

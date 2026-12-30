@@ -1,0 +1,72 @@
+{
+  "dark": {
+    "error": "#FFB4AB",
+    "hover": "#BE448D",
+    "on_error": "#690005",
+    "on_hover": "#FFF8F8",
+    "on_primary": "#440088",
+    "on_secondary": "#3A2756",
+    "on_surface": "#E8E0EB",
+    "on_surface_variant": "#CDC3D5",
+    "on_tertiary": "#620043",
+    "outline_variant": "#4B4453",
+    "primary": "#D7BAFF",
+    "secondary": "#D5BCF6",
+    "surface": "#15121A",
+    "surface_container": "#221E26",
+    "terminal": {
+      "background": "#000000",
+      "foreground": "#e8e0eb",
+      "cursor": "#e8e0eb",
+      "cursor_text": "#000000",
+      "selection_bg": "#4b4453",
+      "selection_fg": "#cdc3d5",
+      "normal": {
+        "black": "#1c1c1c",
+        "red": "#ff5a52",
+        "green": "#22d60a",
+        "yellow": "#f7cf00",
+        "blue": "#4fabff",
+        "magenta": "#f266f5",
+        "cyan": "#12d8d8",
+        "white": "#dddddd"
+      },
+      "bright": {
+        "black": "#9a9a9a",
+        "red": "#ff8a84",
+        "green": "#4dff33",
+        "yellow": "#ffe54a",
+        "blue": "#8cc9ff",
+        "magenta": "#ff96ff",
+        "cyan": "#6bffff",
+        "white": "#ffffff"
+      }
+    },
+    "tertiary": "#FFAFD6"
+  },
+  "version": 2,
+  "wallpapers": [
+    "~/Pictures/wallpapers/Anime-Purple-eyes.png"
+  ],
+  "desktop": {
+    "background": "#18161d",
+    "foreground": "#fdf9fe",
+    "cursor": "#928aa6",
+    "color0": "#403d45",
+    "color8": "#aaa6ab",
+    "color1": "#130d28",
+    "color9": "#191135",
+    "color2": "#1d143b",
+    "color10": "#271b4e",
+    "color3": "#291c50",
+    "color11": "#36266a",
+    "color4": "#56388a",
+    "color12": "#734bb9",
+    "color5": "#6d41a0",
+    "color13": "#9157d6",
+    "color6": "#bab2bc",
+    "color14": "#f8edfb",
+    "color7": "#f3eef5",
+    "color15": "#f3eef5"
+  }
+}

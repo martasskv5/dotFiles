@@ -1,0 +1,72 @@
+{
+  "dark": {
+    "error": "#FFB4AB",
+    "hover": "#71636D",
+    "on_error": "#690005",
+    "on_hover": "#F4E1ED",
+    "on_primary": "#2C303A",
+    "on_secondary": "#2F3035",
+    "on_surface": "#E5E2E2",
+    "on_surface_variant": "#C6C6CC",
+    "on_tertiary": "#382D36",
+    "outline_variant": "#45474B",
+    "primary": "#C3C6D3",
+    "secondary": "#C6C6CB",
+    "surface": "#131314",
+    "surface_container": "#201F20",
+    "terminal": {
+      "background": "#000000",
+      "foreground": "#e5e2e2",
+      "cursor": "#e5e2e2",
+      "cursor_text": "#000000",
+      "selection_bg": "#45474b",
+      "selection_fg": "#c6c6cc",
+      "normal": {
+        "black": "#1c1c1c",
+        "red": "#ff5a52",
+        "green": "#22d60a",
+        "yellow": "#f7cf00",
+        "blue": "#4fabff",
+        "magenta": "#f266f5",
+        "cyan": "#12d8d8",
+        "white": "#dddddd"
+      },
+      "bright": {
+        "black": "#9a9a9a",
+        "red": "#ff8a84",
+        "green": "#4dff33",
+        "yellow": "#ffe54a",
+        "blue": "#8cc9ff",
+        "magenta": "#ff96ff",
+        "cyan": "#6bffff",
+        "white": "#ffffff"
+      }
+    },
+    "tertiary": "#D3C2CD"
+  },
+  "version": 2,
+  "wallpapers": [
+    "~/Pictures/wallpapers/Suoming's Crimson Reverie-edited.jpg"
+  ],
+  "desktop": {
+    "background": "#010001",
+    "foreground": "#e4e4e5",
+    "cursor": "#c6c5c9",
+    "color0": "#010001",
+    "color8": "#929193",
+    "color1": "#73747b",
+    "color9": "#9a9aa4",
+    "color2": "#7e7d82",
+    "color10": "#a8a7ad",
+    "color3": "#818185",
+    "color11": "#acabb1",
+    "color4": "#858588",
+    "color12": "#b2b1b5",
+    "color5": "#858588",
+    "color13": "#b2b1b5",
+    "color6": "#858588",
+    "color14": "#b2b1b5",
+    "color7": "#d0d0d2",
+    "color15": "#d0d0d2"
+  }
+}

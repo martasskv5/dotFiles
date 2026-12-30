@@ -49,8 +49,9 @@ rofi.target = '~/.config/host/rofi/colors.rasi'
 # waybar.template = 'colors-waybar.css'
 # waybar.target = '~/.config/waybar/wallust/colors-waybar.css'
 
-kitty.template = 'colors-kitty.conf'
-kitty.target = '~/.config/host/kitty/colors.conf'
+# The wallpaper-select plugin writes the colors of kitty, as these are hard to read.
+# kitty.template = 'colors-kitty.conf'
+# kitty.target = '~/.config/host/kitty/colors.conf'
 
 # ghostty.template = 'colors-ghostty.conf'
 # ghostty.target = '~/.config/ghostty/wallust.conf'

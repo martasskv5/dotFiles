@@ -58,5 +58,9 @@ layout {
     }
 }
 
-cursor 
+cursor
 
+debug {
+    // Enables direct scanout into hardware overlay planes
+    enable-overlay-planes
+}

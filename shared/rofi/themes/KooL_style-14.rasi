@@ -12,7 +12,7 @@ configuration {
 }
 
 /*****----- Global Properties -----*****/
-@theme "~/.config/rofi/wallust/colors-rofi.rasi"
+@theme "~/.config/host/rofi/colors.rasi"
 
 /*****----- Global Properties -----*****/
 * {

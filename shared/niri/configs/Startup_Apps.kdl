@@ -18,3 +18,6 @@ spawn-at-startup "sh" "-c" "$HOME/.config/niri/scripts/Hyprsunset.sh init"
 spawn-at-startup "sh" "-c" "$HOME/.config/niri/scripts/KeybindsLayoutInit.sh"
 
 spawn-at-startup "sh" "-c" "wlsunset -S 06:00 -s 21:00 -t 3000"
+
+spawn-at-startup "vicinae" "server"
+spawn-at-startup "xwayland-satellite"

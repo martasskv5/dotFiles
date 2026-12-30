@@ -1,0 +1,6 @@
+// Animations of this device. Edited by the Animations page of msettings.
+
+animations {
+    on
+    slowdown 1.0
+}

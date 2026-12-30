@@ -1,2 +1,1 @@
-include optional=true "wallust.kdl"
-include "Startup_Apps.kdl"
+// Anything else that only this device needs.
