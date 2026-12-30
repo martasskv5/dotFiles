@@ -1,1 +1,24 @@
 # Per device overrides for Noctalia v5
+
+# My plugins from the folder I work on them in, elsewhere they come from GitHub.
+# This replaces the whole list of config.toml, so the others are here too.
+[[plugins.source]]
+kind = "git"
+location = "https://github.com/noctalia-dev/official-plugins"
+name = "official"
+
+[[plugins.source]]
+kind = "git"
+location = "https://github.com/noctalia-dev/community-plugins"
+name = "community"
+
+[[plugins.source]]
+enabled = false
+kind = "path"
+location = "~/.local/share/noctalia/plugins"
+name = "local"
+
+[[plugins.source]]
+kind = "path"
+location = "~/Projects/noctalia-plugins"
+name = "martinko-noctalia-plugins"

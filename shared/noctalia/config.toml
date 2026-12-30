@@ -413,10 +413,12 @@ enabled = [
 
     [[plugins.source]]
     kind = "git"
+    location = "https://github.com/noctalia-dev/official-plugins"
     name = "official"
 
     [[plugins.source]]
     kind = "git"
+    location = "https://github.com/noctalia-dev/community-plugins"
     name = "community"
 
     [[plugins.source]]
@@ -426,8 +428,8 @@ enabled = [
     name = "local"
 
     [[plugins.source]]
-    kind = "path"
-    location = "~/Projects/noctalia-plugins"
+    kind = "git"
+    location = "https://github.com/martasskv5/noctalia-plugins"
     name = "martinko-noctalia-plugins"
 
 [shell]
