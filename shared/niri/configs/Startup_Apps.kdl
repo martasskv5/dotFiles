@@ -6,7 +6,8 @@ spawn-at-startup "noctalia"
 spawn-at-startup "nm-applet" "--indicator"
 // spawn-at-startup "swaync"
 // spawn-at-startup "sh" "-c" "$HOME/.config/niri/scripts/Hypridle.sh start"
-spawn-at-startup "swayidle" "-w" "-C" "$HOME/.config/niri/swayidle.conf"
+// Through a shell, because niri does not expand $HOME
+spawn-sh-at-startup "exec swayidle -w -C $HOME/.config/niri/swayidle.conf"
 // spawn-at-startup "rog-control-center"
 spawn-at-startup "blueman-applet"
 
