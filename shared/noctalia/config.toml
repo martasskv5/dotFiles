@@ -407,7 +407,8 @@ enabled = [
     "martasskv5/ssh-agent",
     "martasskv5/wallpaper-select",
     "martasskv5/keybind-cheatsheet-extra",
-    "h-jangra/keyviz"
+    "h-jangra/keyviz",
+    "martasskv5/msettings"
 ]
 
     [[plugins.source]]
