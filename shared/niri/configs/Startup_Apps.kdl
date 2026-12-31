@@ -22,3 +22,5 @@ spawn-at-startup "sh" "-c" "$HOME/.config/niri/scripts/Polkit.sh"
 // spawn-at-startup "sh" "-c" "wlsunset -S 06:00 -s 21:00 -t 3000"
 
 spawn-at-startup "vicinae" "server"
+
+spawn-sh-at-startup "sleep 60; exec $HOME/.cargo/bin/mshell check --notify"
