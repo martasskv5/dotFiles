@@ -86,7 +86,7 @@
             "Settings": [
               {
                 "Property": "Keys",
-                "Value": "Control+Alt+Keypad5"
+                "Value": "Shift+Keypad0"
               }
             ],
             "Enable": true
@@ -96,7 +96,7 @@
             "Settings": [
               {
                 "Property": "Keys",
-                "Value": "Control+Alt+Keypad4"
+                "Value": "Control+Add"
               }
             ],
             "Enable": true
@@ -106,7 +106,7 @@
             "Settings": [
               {
                 "Property": "Keys",
-                "Value": "Control+Alt+Keypad3"
+                "Value": "Control+Subtract"
               }
             ],
             "Enable": true
@@ -116,7 +116,7 @@
             "Settings": [
               {
                 "Property": "Keys",
-                "Value": "Control+Alt+Keypad2"
+                "Value": "Control+Alt+D1"
               }
             ],
             "Enable": true
@@ -158,6 +158,7 @@
         "WheelBindings": [],
         "DisablePressure": false,
         "DisableTilt": false,
+        "DisableRotation": false,
         "EnableDragBindings": false
       }
     }
