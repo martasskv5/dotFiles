@@ -32,3 +32,5 @@ shared/xnviewmp/Thumb.db
 shared/xnviewmp/XnView.db
 
 migration-audit/*
+hosts/*/apps/OpenTabletDriver/Logs/*
+hosts/*/apps/OpenTabletDriver/Plugins/*

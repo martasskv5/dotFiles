@@ -1,5 +1,6 @@
 # Packages for nb995-btw only. Kept by `mshell install` and `mshell remove`.
 # `## Name` starts a category, `# redundant: <why>` keeps a package from being installed on new devices.
+# without: CachyOS, Boot and kernel
 
 ## Essentials
 gnome-keyring
@@ -123,3 +124,6 @@ texlive-bibtexextra
 
 ## Fonts
 ttf-fantasque-nerd
+
+## Unsorted
+vulkan-intel
