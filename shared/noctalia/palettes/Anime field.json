@@ -1,0 +1,72 @@
+{
+  "dark": {
+    "error": "#FFB4AB",
+    "hover": "#CB88E6",
+    "on_error": "#690005",
+    "on_hover": "#571973",
+    "on_primary": "#003350",
+    "on_secondary": "#0C334C",
+    "on_surface": "#DFE3E9",
+    "on_surface_variant": "#BEC7D2",
+    "on_tertiary": "#4E0E6A",
+    "outline_variant": "#3F4850",
+    "primary": "#90CDFF",
+    "secondary": "#A8CAEA",
+    "surface": "#0F1418",
+    "surface_container": "#1C2025",
+    "terminal": {
+      "background": "#000000",
+      "bright": {
+        "black": "#9a9a9a",
+        "blue": "#8cc9ff",
+        "cyan": "#6bffff",
+        "green": "#4dff33",
+        "magenta": "#ff96ff",
+        "red": "#ff8a84",
+        "white": "#ffffff",
+        "yellow": "#ffe54a"
+      },
+      "cursor": "#dfe3e9",
+      "cursor_text": "#000000",
+      "foreground": "#dfe3e9",
+      "normal": {
+        "black": "#1c1c1c",
+        "blue": "#4fabff",
+        "cyan": "#12d8d8",
+        "green": "#22d60a",
+        "magenta": "#f266f5",
+        "red": "#ff5a52",
+        "white": "#dddddd",
+        "yellow": "#f7cf00"
+      },
+      "selection_bg": "#3f4850",
+      "selection_fg": "#bec7d2"
+    },
+    "tertiary": "#EBB2FF"
+  },
+  "desktop": {
+    "background": "#000307",
+    "color0": "#141c1f",
+    "color1": "#457eaa",
+    "color10": "#7bb179",
+    "color11": "#63ace4",
+    "color12": "#c7dc52",
+    "color13": "#c4deeb",
+    "color14": "#cbe2eb",
+    "color15": "#dde8ed",
+    "color2": "#5c855b",
+    "color3": "#4a81ab",
+    "color4": "#95a53d",
+    "color5": "#93a7b0",
+    "color6": "#98aab0",
+    "color7": "#dde8ed",
+    "color8": "#9aa2a6",
+    "color9": "#5ca8e3",
+    "cursor": "#edf5f8",
+    "foreground": "#edf5f8"
+  },
+  "version": 2,
+  "wallpapers": [
+    "~/Pictures/wallpapers/cute-anime-background-Anime-Wallpapers-evergarden-ghibli-field.webp"
+  ]
+}
