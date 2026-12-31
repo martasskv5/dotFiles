@@ -206,3 +206,6 @@ ttf-liberation
 ttf-meslo-nerd
 ttf-opensans
 ttf-plus-jakarta-sans
+
+## Unsorted
+python-hidapi

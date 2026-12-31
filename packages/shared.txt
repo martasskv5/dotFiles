@@ -184,6 +184,7 @@ qalculate-gtk
 qbittorrent
 thunderbird
 xarchiver
+zfontmanager
 
 ## Media and graphics
 distroav
