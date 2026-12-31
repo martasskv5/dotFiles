@@ -24,11 +24,11 @@ binds {
     // Mod+Shift+Return hotkey-overlay-title="Drop terminal" { spawn-sh "$HOME/.config/niri/scripts/Dropterminal.sh kitty"; }
     // Mod+V hotkey-overlay-title="Clipboard manager" { spawn-sh "$HOME/.config/niri/scripts/ClipManager.sh"; }
     Mod+V hotkey-overlay-title="Clipboard manager" { spawn-sh "noctalia msg panel-toggle clipboard"; }
-    Mod+Alt+E hotkey-overlay-title="Emoji picker" { spawn-sh "$HOME/.config/niri/scripts/RofiEmoji.sh"; }
-    Mod+S hotkey-overlay-title="Search" { spawn-sh "$HOME/.config/niri/scripts/RofiSearch.sh"; }
+    // Mod+Alt+E hotkey-overlay-title="Emoji picker" { spawn-sh "$HOME/.config/niri/scripts/RofiEmoji.sh"; }
+    // Mod+S hotkey-overlay-title="Search" { spawn-sh "$HOME/.config/niri/scripts/RofiSearch.sh"; }
     Mod+Ctrl+S hotkey-overlay-title="Window switcher" { spawn-sh "rofi -show window"; }
     // Mod+Shift+K hotkey-overlay-title="Show keybind list" { spawn-sh "$HOME/.config/niri/scripts/KeyBinds.sh"; }
-    Mod+Alt+R hotkey-overlay-title="Refresh session" { spawn-sh "$HOME/.config/niri/scripts/Refresh.sh"; }
+    Mod+Alt+R hotkey-overlay-title="Refresh session" { spawn-sh "$HOME/.cargo/bin/mshell refresh"; }
     Mod+Shift+G hotkey-overlay-title="Toggle game mode" { spawn-sh "$HOME/.cargo/bin/mshell toggle game"; }
     // Mod+Alt+L { spawn-sh "$HOME/.config/niri/scripts/ChangeLayout.sh"; }
     // Mod+Ctrl+B { spawn-sh "$HOME/.config/niri/scripts/WaybarStyles.sh"; }
@@ -39,7 +39,7 @@ binds {
     Mod+Ctrl+R hotkey-overlay-title="Rofi themes" { spawn-sh "noctalia msg panel-toggle martasskv5/msettings:panel rofi-themes"; }
     //Mod+W hotkey-overlay-title="Select wallpaper" { spawn-sh "$HOME/.config/niri/UserScripts/WallpaperSelect.sh"; }
     Mod+W hotkey-overlay-title="Select wallpaper" { spawn-sh "noctalia msg panel-toggle martasskv5/wallpaper-select:picker"; }
-    Mod+Shift+W hotkey-overlay-title="Wallpaper effects" { spawn-sh "$HOME/.config/niri/UserScripts/WallpaperEffects.sh"; }
+    // Mod+Shift+W hotkey-overlay-title="Wallpaper effects" { spawn-sh "$HOME/.config/niri/UserScripts/WallpaperEffects.sh"; }
     Ctrl+Alt+W hotkey-overlay-title="Random wallpaper" { spawn "noctalia" "msg" "plugin" "martasskv5/wallpaper-select:daemon" "all" "random"; }
 
     // Session / system
