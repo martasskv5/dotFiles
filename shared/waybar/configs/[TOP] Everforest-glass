@@ -100,7 +100,7 @@
 	"format-icons": [
 		"▁", "▂", "▃", "▄", "▅", "▆", "▇", "█"
 	],
-	"on-click-right": "gnome-system-monitor",
+	"on-click-right": "missioncenter",
 },
 
 "disk#forest": {

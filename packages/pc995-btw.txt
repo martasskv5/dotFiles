@@ -18,6 +18,8 @@ dmraid
 dosfstools
 e2fsprogs
 f2fs-tools
+firewall-config # redundant: only for firewalld
+firewalld # redundant: conflicts with ufw
 fsarchiver
 inetutils
 jfsutils
@@ -44,6 +46,7 @@ snapper
 sysfsutils
 texinfo
 tpm2-tools
+ufw
 ufw-extras
 which
 xfsprogs
@@ -127,7 +130,6 @@ zenity
 ai.storyteller.craft-anything
 alacritty # redundant: kitty does it
 ktouch
-mission-center # redundant: gnome-system-monitor does it
 
 ## Media and graphics
 ai.storyteller.soundcraft

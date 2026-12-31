@@ -58,7 +58,7 @@
 "cpu#vertical": {
 	"format": "󰍛\n{usage}%",
 	"interval": 1,
-	"on-click-right": "gnome-system-monitor",
+	"on-click-right": "missioncenter",
 },
 
 "memory#vertical": {

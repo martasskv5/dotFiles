@@ -37,8 +37,6 @@ debtap
 decman # redundant: mshell replaced it
 downgrade
 exfatprogs
-firewall-config # redundant: only for firewalld
-firewalld # redundant: conflicts with ufw
 flatpak
 linux-firmware
 nano
@@ -48,7 +46,6 @@ pacman-contrib
 reflector
 snappers
 sudo
-ufw
 xdg-user-dirs
 yadm # redundant: mshell link and collect replaced it
 
@@ -172,13 +169,14 @@ discord
 disig-web-signer
 filezilla
 font-manager
-gnome-system-monitor
+gnome-system-monitor # redundant: mission-center does it
 hunspell-sk
 kdeconnect
 keepass
 libreoffice-fresh
 localsend
 luciole-git
+mission-center
 mousepad
 obsidian
 openboard
@@ -279,6 +277,7 @@ iperf3
 iwd # redundant: networkmanager uses wpa_supplicant
 libvncserver
 netbird
+nethogs # setcap: cap_net_admin,cap_net_raw,cap_dac_read_search,cap_sys_ptrace+pe
 nmap
 nss-mdns
 openbsd-netcat

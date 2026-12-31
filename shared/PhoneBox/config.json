@@ -660,7 +660,7 @@
       "label": "System Monitor",
       "icon": "\uD83D\uDCCA",
       "color": "#22c55e",
-      "cmd": "gnome-system-monitor",
+      "cmd": "missioncenter",
       "toggle": false,
       "subPageHold": false
     },

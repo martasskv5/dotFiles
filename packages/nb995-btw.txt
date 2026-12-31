@@ -9,7 +9,10 @@ xdg-desktop-portal-gtk
 
 ## Base system
 expac
+firewall-config
+firewalld
 libnewt
+ufw # redundant: conflicts with firewalld, which has the zones
 zram-generator
 
 ## CachyOS
@@ -108,7 +111,6 @@ cifs-utils
 lamco-rdp-server
 linux-wifi-hotspot
 lldap-bin
-nethogs
 samba
 socat
 spoofdpi-bin
