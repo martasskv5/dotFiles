@@ -17,6 +17,7 @@ shared/filezilla/sitemanager.xml
 shared/go/telemetry/*
 shared/luciole/.settings.toml.lock
 shared/nvim/local-plugins/*
+shared/niri/wallpaper_effects/.wallpaper_current
 shared/OpenTabletDriver/Logs/*
 shared/PhoneBox/lan-cert.pfx
 shared/PhoneBox/*.bak

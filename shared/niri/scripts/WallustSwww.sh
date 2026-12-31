@@ -7,7 +7,7 @@ set -euo pipefail
 
 # Inputs and paths
 passed_path="${1:-}"
-rofi_link="$HOME/.config/rofi/.current_wallpaper"
+rofi_link="$HOME/.config/host/rofi/.current_wallpaper"
 wallpaper_current="$HOME/.config/niri/wallpaper_effects/.wallpaper_current"
 
 read_wallpaper_from_query() {
