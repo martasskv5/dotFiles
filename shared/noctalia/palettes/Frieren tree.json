@@ -16,57 +16,57 @@
     "surface_container": "#201F26",
     "terminal": {
       "background": "#000000",
-      "foreground": "#e5e0eb",
-      "cursor": "#e5e0eb",
-      "cursor_text": "#000000",
-      "selection_bg": "#484553",
-      "selection_fg": "#c9c4d5",
-      "normal": {
-        "black": "#1c1c1c",
-        "red": "#ff5a52",
-        "green": "#22d60a",
-        "yellow": "#f7cf00",
-        "blue": "#4fabff",
-        "magenta": "#f266f5",
-        "cyan": "#12d8d8",
-        "white": "#dddddd"
-      },
       "bright": {
         "black": "#9a9a9a",
-        "red": "#ff8a84",
-        "green": "#4dff33",
-        "yellow": "#ffe54a",
         "blue": "#8cc9ff",
-        "magenta": "#ff96ff",
         "cyan": "#6bffff",
-        "white": "#ffffff"
-      }
+        "green": "#4dff33",
+        "magenta": "#ff96ff",
+        "red": "#ff8a84",
+        "white": "#ffffff",
+        "yellow": "#ffe54a"
+      },
+      "cursor": "#e5e0eb",
+      "cursor_text": "#000000",
+      "foreground": "#e5e0eb",
+      "normal": {
+        "black": "#1c1c1c",
+        "blue": "#4fabff",
+        "cyan": "#12d8d8",
+        "green": "#22d60a",
+        "magenta": "#f266f5",
+        "red": "#ff5a52",
+        "white": "#dddddd",
+        "yellow": "#f7cf00"
+      },
+      "selection_bg": "#484553",
+      "selection_fg": "#c9c4d5"
     },
     "tertiary": "#FFACE7"
+  },
+  "desktop": {
+    "background": "#101012",
+    "color0": "#39383b",
+    "color1": "#2f2a5d",
+    "color10": "#423c81",
+    "color11": "#7a70c3",
+    "color12": "#8378cd",
+    "color13": "#d08d8d",
+    "color14": "#c0aed2",
+    "color15": "#d7cee0",
+    "color2": "#322d61",
+    "color3": "#5c5492",
+    "color4": "#625a9a",
+    "color5": "#9c6a6a",
+    "color6": "#90839e",
+    "color7": "#d7cee0",
+    "color8": "#96909d",
+    "color9": "#3e387c",
+    "cursor": "#968fb8",
+    "foreground": "#e9e3ef"
   },
   "version": 2,
   "wallpapers": [
     "~/Pictures/wallpapers/Frieren.jpg"
-  ],
-  "desktop": {
-    "background": "#101012",
-    "foreground": "#e9e3ef",
-    "cursor": "#968fb8",
-    "color0": "#39383b",
-    "color8": "#96909d",
-    "color1": "#2f2a5d",
-    "color9": "#3e387c",
-    "color2": "#322d61",
-    "color10": "#423c81",
-    "color3": "#5c5492",
-    "color11": "#7a70c3",
-    "color4": "#625a9a",
-    "color12": "#8378cd",
-    "color5": "#9c6a6a",
-    "color13": "#d08d8d",
-    "color6": "#90839e",
-    "color14": "#c0aed2",
-    "color7": "#d7cee0",
-    "color15": "#d7cee0"
-  }
+  ]
 }
