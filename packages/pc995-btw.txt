@@ -126,9 +126,11 @@ zenity
 
 ## Apps
 ai.storyteller.craft-anything
+firefox
 ktouch
 
 ## Media and graphics
+ai.storyteller.filmcraft
 ai.storyteller.soundcraft
 blender
 gst-plugins-bad
@@ -146,20 +148,16 @@ aspnet-targeting-pack-10.0
 cargo:rustlings
 cloc
 dotnet-sdk-10.0
-dotnet:dotnet-script
-dotnet:nswag.consolecore
+github-cli
+gitleaks
 infisical-bin
 meld
 mold
 ollama
 perf
-pnpm:@angular/cli
-pnpm:cline
 pnpm:opencode-omniroute-auth
+rscode
 rscode-bin # redundant: conflicts with rscode
-uv:repowise # installed with fastembed
-uv:ruff
-uv:ty
 
 ## CLI tools
 duf
@@ -186,10 +184,10 @@ wpa_supplicant
 xl2tpd
 
 ## Documents and LaTeX
+mdbook
 mermaid-cli
 texlive-fontsrecommended
 uv:pptx2markdown
-uv:zensical
 
 ## Fonts
 awesome-terminal-fonts
@@ -198,6 +196,7 @@ noto-fonts-cjk
 ttf-bitstream-vera
 ttf-dejavu
 ttf-geist
+ttf-google-sans-flex-variable
 ttf-liberation
 ttf-meslo-nerd
 ttf-opensans

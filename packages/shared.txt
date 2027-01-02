@@ -202,16 +202,23 @@ cmake
 docker
 dotnet-runtime-10.0
 dotnet-targeting-pack-10.0
+dotnet:dotnet-script
+dotnet:nswag.consolecore
 jadx
 lazygit
 mercurial
 opencode
+pnpm:@angular/cli
+pnpm:cline
 pyside6
 python-pip
 scrcpy
 strace
 t3-code-bin
 tree-sitter-cli
+uv:repowise # installed with fastembed
+uv:ruff
+uv:ty
 
 ## CLI tools
 bat
@@ -278,6 +285,7 @@ texlive-latexrecommended
 texlive-luatex
 texlive-mathscience
 texstudio
+uv:zensical
 
 ## Fonts
 adobe-source-code-pro-fonts
