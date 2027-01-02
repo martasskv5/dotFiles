@@ -5,7 +5,6 @@
 pnpm
 rustup
 uv
-zed
 
 ## Base system
 accountsservice
@@ -150,7 +149,6 @@ cloc
 dotnet-sdk-10.0
 github-cli
 gitleaks
-infisical-bin
 meld
 mold
 ollama

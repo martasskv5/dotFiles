@@ -24,6 +24,7 @@ visual-studio-code-bin
 wireplumber
 xwayland-satellite
 yay
+zed
 zen-browser-bin
 zsh
 
@@ -204,6 +205,7 @@ dotnet-runtime-10.0
 dotnet-targeting-pack-10.0
 dotnet:dotnet-script
 dotnet:nswag.consolecore
+infisical-bin
 jadx
 lazygit
 mercurial
