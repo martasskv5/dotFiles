@@ -73,9 +73,15 @@ wine
 android-apktool
 android-tools
 apachedirectorystudio
+cargo:cargo-edit
+cargo:cargo-progenitor
+cargo:openapi-to-rust
 clang
 docker-compose
 dotnet-host-bin
+dotnet:dotnet-ef
+dotnet:microsoft.openapi.kiota
+dotnet:refitter
 gcc
 go
 gradle
@@ -83,6 +89,10 @@ infisical
 make
 mosquitto
 packettracer
+pnpm:@mermaid-js/mermaid-cli
+pnpm:@pnpm/exe
+pnpm:freebuff
+pnpm:typescript
 podman
 podman-compose
 powershell
@@ -117,6 +127,7 @@ xrdp
 biber
 tectonic
 texlive-bibtexextra
+uv:pdf2docx
 
 ## Fonts
 ttf-fantasque-nerd
