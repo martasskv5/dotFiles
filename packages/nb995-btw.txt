@@ -42,11 +42,7 @@ supergfxctl
 
 ## Desktop
 gvfs
-hyprdynamicmonitors-bin # redundant: only for Hyprland, kanshi does it
-lightdm # redundant: conflicts with greetd, which starts mlock
-lightdm-gtk-greeter # redundant: only for lightdm
 openbox
-pixie-sddm-git # redundant: only for sddm
 
 ## Apps
 cachy-browser
