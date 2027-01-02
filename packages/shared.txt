@@ -16,7 +16,6 @@ noctalia
 pipewire
 pipewire-alsa
 pipewire-pulse
-sddm # redundant: mlock with greetd replaced it
 starship
 swayidle
 thunar
@@ -32,7 +31,6 @@ zsh
 base
 base-devel
 btrfs-progs
-chrony # redundant: conflicts with systemd-timesyncd
 debtap
 decman # redundant: mshell replaced it
 downgrade
@@ -47,7 +45,6 @@ reflector
 snappers
 sudo
 xdg-user-dirs
-yadm # redundant: mshell link and collect replaced it
 
 ## CachyOS
 cachyos-hello
@@ -70,7 +67,6 @@ sbctl
 ## Hardware and drivers
 alsa-firmware
 alsa-utils
-auto-cpufreq # redundant: conflicts with power-profiles-daemon, which noctalia and game mode use
 bluez
 bluez-utils
 bolt
@@ -81,7 +77,6 @@ cpupower
 cups
 ddcutil
 displaylink
-envycontrol # redundant: conflicts with supergfxctl of nb995-btw
 faustus-hyperkvm-dkms-git
 foomatic-db
 foomatic-db-engine
@@ -104,17 +99,13 @@ vulkan-tools
 ## Desktop
 blueman
 cage
-cliphist # redundant: noctalia has the clipboard
 ffmpegthumbnailer
 grim
-gromit-mpx # redundant: wayscriber-bin does it
 gtk-engine-murrine
 gvfs-afc
 gvfs-mtp
-hypridle # redundant: swayidle does it
 hyprland
 hyprpicker
-hyprshot # redundant: niri takes the screenshots
 kanshi
 ksshaskpass
 kvantum
@@ -122,7 +113,6 @@ layer-shell-qt5
 mpvpaper
 network-manager-applet
 niri-settings-git
-nirimod-git # redundant: niri-settings-git does it
 nwg-displays
 nwg-look
 pamixer
@@ -136,26 +126,20 @@ qt6-tools
 qt6-virtualkeyboard
 qt6ct
 rofi
-satty # redundant: swappy does it
-sddm-silent-theme # redundant: only for sddm
 slurp
 spicetify-cli
 swappy
-swaync # redundant: conflicts with noctalia, which shows the notifications
 thunar-archive-plugin
 thunar-volman
 tumbler
 wallust
 wayland-utils
-waypaper-git # redundant: noctalia chooses the wallpaper
 wayscriber-bin
 wdisplays-persistent
 weston
 wl-mirror
-wlogout # redundant: noctalia has the session menu
 wlopm
 wlr-randr
-wlsunset # redundant: conflicts with the night light of noctalia
 xdg-desktop-portal-hyprland
 xdg-desktop-portal-wlr
 xorg-server-xephyr
@@ -169,7 +153,6 @@ discord
 disig-web-signer
 filezilla
 font-manager
-gnome-system-monitor # redundant: mission-center does it
 hunspell-sk
 kdeconnect
 keepass
@@ -225,7 +208,6 @@ mercurial
 opencode
 pyside6
 python-pip
-python-pyquery # redundant: only the old weather script used it
 scrcpy
 strace
 t3-code-bin
@@ -237,7 +219,6 @@ bc
 btop
 cava
 chafa
-cli-visualizer # redundant: cava does it
 cmatrix
 eza
 fastfetch
@@ -248,10 +229,8 @@ gdu
 inotify-tools
 jq
 keychain
-lsd # redundant: eza does it
 mc
 micro
-ncdu # redundant: gdu does it
 nvtop
 ripgrep
 tty-clock
@@ -270,12 +249,10 @@ wget
 ## Network
 arp-scan
 bind
-dhcpcd # redundant: conflicts with networkmanager
 ethtool
 freerdp
 gnome-network-displays-git
 iperf3
-iwd # redundant: networkmanager uses wpa_supplicant
 libvncserver
 netbird
 nethogs # setcap: cap_net_admin,cap_net_raw,cap_dac_read_search,cap_sys_ptrace+pe

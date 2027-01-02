@@ -18,8 +18,6 @@ dmraid
 dosfstools
 e2fsprogs
 f2fs-tools
-firewall-config # redundant: only for firewalld
-firewalld # redundant: conflicts with ufw
 fsarchiver
 inetutils
 jfsutils
@@ -128,7 +126,6 @@ zenity
 
 ## Apps
 ai.storyteller.craft-anything
-alacritty # redundant: kitty does it
 ktouch
 
 ## Media and graphics
@@ -179,7 +176,6 @@ unrar
 ## Network
 dnsmasq
 modemmanager
-netctl # redundant: conflicts with networkmanager
 networkmanager-openvpn
 nfs-utils
 openldap
