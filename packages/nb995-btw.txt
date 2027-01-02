@@ -85,7 +85,6 @@ dotnet:refitter
 gcc
 go
 gradle
-infisical
 make
 mosquitto
 packettracer
